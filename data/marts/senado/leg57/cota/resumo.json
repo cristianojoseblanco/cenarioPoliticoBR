@@ -2,70 +2,70 @@
   "casa": "senado",
   "legislatura": "57",
   "parlamentares": 103,
-  "total_real": 134921493.02578062,
-  "mediana_por_mes_real": 38969.172469517354,
+  "total_real": 135703724.80226535,
+  "mediana_por_mes_real": 39023.708306828616,
   "categorias": [
     {
       "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-      "valor_real": 32304357.187096342
+      "valor_real": 32422348.985590246
     },
     {
       "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-      "valor_real": 28507455.644901536
+      "valor_real": 28747840.84597638
     },
     {
       "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-      "valor_real": 25084238.190776054
+      "valor_real": 25221458.341402028
     },
     {
       "categoria": "Divulgação da atividade parlamentar",
-      "valor_real": 22633506.77335169
+      "valor_real": 22809483.62377798
     },
     {
       "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
-      "valor_real": 20470949.330108088
+      "valor_real": 20549055.575391024
     },
     {
       "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos. ",
-      "valor_real": 4887400.122622475
+      "valor_real": 4911017.874450716
     },
     {
       "categoria": "Serviços de Segurança Privada",
-      "valor_real": 22671.12515301534
+      "valor_real": 22702.8525086315
     }
   ],
   "eleitoral": {
     "ano_eleicao": 2026,
     "parlamentares": 59,
-    "total_antes": 3448592.523185066,
-    "total_eleicao": 2864320.099043649,
+    "total_antes": 3453418.6939472076,
+    "total_eleicao": 2868328.6033312622,
     "aumentaram": 26,
-    "mediana_razao": 0.8200564560624306
+    "mediana_razao": 0.8200564560624305
   },
   "reeleicao": null,
   "rede": {
     "todos": {
       "pares": 3113,
-      "ligados": 491,
-      "conc_com": 0.6359639167785645,
-      "conc_sem": 0.6171756982803345,
-      "spearman": 0.027501258859183225
+      "ligados": 494,
+      "conc_com": 0.6365421414375305,
+      "conc_sem": 0.6170451641082764,
+      "spearman": 0.028733616215535312
     },
     "mesmo partido": {
       "pares": 326,
-      "ligados": 62,
-      "conc_com": 0.8280844688415527,
-      "conc_sem": 0.8136990666389465,
-      "spearman": 0.05220875324510205
+      "ligados": 63,
+      "conc_com": 0.828444242477417,
+      "conc_sem": 0.8135582804679871,
+      "spearman": 0.05331874219724406
     },
     "partidos diferentes": {
       "pares": 2787,
-      "ligados": 429,
-      "conc_com": 0.6081982851028442,
-      "conc_sem": 0.5951731204986572,
-      "spearman": 0.01761369757388053
+      "ligados": 431,
+      "conc_com": 0.6084914803504944,
+      "conc_sem": 0.5951084494590759,
+      "spearman": 0.018261082371430204
     }
   },
   "patrimonio": {},
-  "ipca_ate": "202609"
+  "ipca_ate": "202610"
 }

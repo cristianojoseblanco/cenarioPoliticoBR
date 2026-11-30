@@ -122,31 +122,31 @@
       }
     ],
     "primeiro_voto": "2019-02-12",
-    "ultimo_voto": "2026-10-14",
-    "votos": 2343,
-    "segue_partido": 0.6267,
-    "n_segue_partido": 1870,
+    "ultimo_voto": "2026-11-25",
+    "votos": 2355,
+    "segue_partido": 0.6269,
+    "n_segue_partido": 1871,
     "com_bancada": 0.5928,
     "n_com_bancada": 2235,
-    "apoio_gov": 0.5489,
-    "n_apoio_gov": 1860,
+    "apoio_gov": 0.5468,
+    "n_apoio_gov": 1871,
     "rebeldias": 698,
     "partido_atual": "MISSÃO",
-    "meses_bancada_pequena": 8,
+    "meses_bancada_pequena": 9,
     "bancada_pequena_atual": true,
     "legislaturas": [
       {
-        "imprevisibilidade": 0.0507,
-        "imprev_partido": 0.0242,
-        "imprev_surpresas": 73,
+        "imprevisibilidade": 0.0473,
+        "imprev_partido": 0.0237,
+        "imprev_surpresas": 68,
         "imprev_votos": 1439,
-        "imprev_posicao": 54,
+        "imprev_posicao": 74,
         "imprev_total": 579,
         "emendas_pago": 75024804.76,
         "emendas_execucao": 0.9177,
         "emendas_base": 0.1998,
         "emendas_qtd": 29,
-        "cota_mes_real": 24111.9271,
+        "cota_mes_real": 24145.6708,
         "cota_divulgacao": 0.0027,
         "leg": "56",
         "governo": "Governo Bolsonaro",
@@ -293,103 +293,107 @@
         ]
       },
       {
-        "imprevisibilidade": 0.0956,
-        "imprev_partido": 0.0372,
-        "imprev_surpresas": 85,
-        "imprev_votos": 889,
+        "imprevisibilidade": 0.1032,
+        "imprev_partido": 0.0365,
+        "imprev_surpresas": 93,
+        "imprev_votos": 901,
         "imprev_posicao": 2,
-        "imprev_total": 576,
+        "imprev_total": 577,
         "emendas_pago": 87450761.73,
-        "emendas_execucao": 0.7845,
+        "emendas_execucao": 0.7819,
         "emendas_base": 0.4721,
         "emendas_qtd": 31,
-        "cota_mes_real": 15175.989,
+        "cota_mes_real": 15197.221,
         "cota_divulgacao": 0.0,
         "leg": "57",
         "governo": "Governo Lula (3º mandato)",
         "partido": "UNIÃO",
         "comunidade": "C1",
-        "apoio_gov": 0.2444,
-        "disciplina": 0.5098,
-        "participacao": 0.7934,
-        "apoio_percentil": 0.0213,
-        "posicao_media": -0.5239,
+        "apoio_gov": 0.2434,
+        "disciplina": 0.5107,
+        "participacao": 0.7956,
+        "apoio_percentil": 0.0261,
+        "posicao_media": -0.5219,
         "posicoes": [
           {
             "fim": "2023-10-03",
-            "posicao": -0.3054
+            "posicao": -0.3008
           },
           {
             "fim": "2023-11-22",
-            "posicao": -0.3248
+            "posicao": -0.3216
           },
           {
             "fim": "2023-12-15",
-            "posicao": -0.5748
+            "posicao": -0.5716
           },
           {
             "fim": "2024-03-13",
-            "posicao": -0.5386
+            "posicao": -0.5363
           },
           {
             "fim": "2024-05-21",
-            "posicao": -0.4421
+            "posicao": -0.4405
           },
           {
             "fim": "2024-08-14",
-            "posicao": -0.4993
+            "posicao": -0.4967
           },
           {
             "fim": "2024-11-05",
-            "posicao": -0.4673
+            "posicao": -0.465
           },
           {
             "fim": "2024-12-17",
-            "posicao": -0.5476
+            "posicao": -0.5449
           },
           {
             "fim": "2025-04-01",
-            "posicao": -0.4678
+            "posicao": -0.465
           },
           {
             "fim": "2025-05-26",
-            "posicao": -0.5471
+            "posicao": -0.5437
           },
           {
             "fim": "2025-06-11",
-            "posicao": -0.5518
+            "posicao": -0.5484
           },
           {
             "fim": "2025-07-15",
-            "posicao": -0.6757
+            "posicao": -0.671
           },
           {
             "fim": "2025-09-02",
-            "posicao": -0.6871
+            "posicao": -0.6828
           },
           {
             "fim": "2025-10-14",
-            "posicao": -0.5567
+            "posicao": -0.5529
           },
           {
             "fim": "2025-11-05",
-            "posicao": -0.486
+            "posicao": -0.4832
           },
           {
             "fim": "2025-12-09",
-            "posicao": -0.5077
+            "posicao": -0.5051
           },
           {
             "fim": "2026-03-03",
-            "posicao": -0.6138
+            "posicao": -0.6115
           },
           {
             "fim": "2026-05-19",
-            "posicao": -0.6344
+            "posicao": -0.6313
           },
           {
-            "fim": "2026-10-14",
-            "posicao": -0.5271
+            "fim": "2026-11-24",
+            "posicao": -0.5396
+          },
+          {
+            "fim": "2026-11-25",
+            "posicao": -0.527
           }
         ]
       }

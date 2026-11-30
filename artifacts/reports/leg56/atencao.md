@@ -3,7 +3,7 @@
 
 ## Wikipédia
 
-- 104 de 593 deputados com verbete identificado.
+- 117 de 593 deputados com verbete identificado.
 
 | Deputado | Partido | Visitas por mês |
 | --- | --- | --- |
@@ -49,10 +49,10 @@
 
 | Atenção | Com | Todos | Dentro do partido | n |
 | --- | --- | --- | --- | --- |
-| visitas_mes | apoio_gov | -0,10 | -0,35* | 104 |
-| visitas_mes | disciplina | 0,03 | -0,03 | 104 |
-| visitas_mes | extremidade | 0,15 | 0,11 | 102 |
-| visitas_mes | pago | -0,11 | -0,05 | 103 |
+| visitas_mes | apoio_gov | -0,09 | -0,30* | 117 |
+| visitas_mes | disciplina | -0,01 | -0,09 | 117 |
+| visitas_mes | extremidade | 0,15 | 0,05 | 115 |
+| visitas_mes | pago | -0,11 | -0,02 | 116 |
 | discursos | apoio_gov | -0,36* | -0,14* | 593 |
 | discursos | disciplina | 0,01 | -0,07 | 591 |
 | discursos | extremidade | 0,30* | 0,06 | 520 |
@@ -61,7 +61,7 @@
 | palavras | disciplina | 0,02 | -0,07 | 591 |
 | palavras | extremidade | 0,30* | 0,04 | 520 |
 | palavras | pago | -0,05 | 0,04 | 546 |
-| visitas_mes | discursos | 0,23 | 0,12 | 104 |
-| visitas_mes | palavras | 0,23 | 0,14 | 104 |
+| visitas_mes | discursos | 0,23 | 0,14 | 117 |
+| visitas_mes | palavras | 0,23 | 0,15 | 117 |
 
 \* p < 0,01.

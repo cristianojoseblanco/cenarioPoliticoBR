@@ -9,18 +9,18 @@
     "coautoria": 0.5,
     "frentes": 0.5
   },
-  "comunidades_multi": 5,
-  "comunidades_voto": 6,
-  "ari_multi_voto": 0.8027330828234307,
-  "ari_multi_partido": 0.3381060133563634,
-  "ari_voto_partido": 0.38469695770037343,
-  "pares_coautoria": 13993,
+  "comunidades_multi": 6,
+  "comunidades_voto": 7,
+  "ari_multi_voto": 0.8909353639905943,
+  "ari_multi_partido": 0.36673009311599986,
+  "ari_voto_partido": 0.39725841173165494,
+  "pares_coautoria": 14155,
   "pares_frentes": 166176,
   "frentes_analisadas": 320,
   "frentes_tematicas_efeito_claro": [
     "Agropecuária (FPA)",
-    "Evangélica",
+    "Agricultura Familiar",
     "Segurança Pública"
   ],
-  "frentes_bloco": 47
+  "frentes_bloco": 43
 }

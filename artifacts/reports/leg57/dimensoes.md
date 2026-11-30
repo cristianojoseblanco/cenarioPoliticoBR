@@ -1,30 +1,30 @@
 # Dimensões de voto
 
-522 deputados (com valor em 30%+ das votações) × 1.039 votações.
+522 deputados (com valor em 30%+ das votações) × 1.051 votações.
 
 | Dimensão | Variância explicada | Corr. com eixo entre polos | Corr. com apoio ao governo | Corr. com participação |
 | --- | --- | --- | --- | --- |
-| 1 | 53,9% | 0,99 | 1,00 | -0,03 |
-| 2 | 13,1% | -0,08 | 0,05 | -0,25 |
+| 1 | 53,9% | 1,00 | 1,00 | -0,03 |
+| 2 | 13,0% | -0,08 | 0,05 | -0,25 |
 | 3 | 2,6% | 0,01 | 0,05 | -0,05 |
 
 ## Dimensão 1: temas com mais peso
 
 Peso relativo (1 = média das votações; acima de 1 = o tema define mais esta dimensão).
 
-- Relações Internacionais e Comércio Exterior: 1,17 (53 votações)
-- Educação: 1,16 (54 votações)
-- Direito e Justiça: 1,13 (51 votações)
+- Relações Internacionais e Comércio Exterior: 1,16 (53 votações)
+- Educação: 1,16 (55 votações)
+- Direito e Justiça: 1,14 (52 votações)
 - Economia: 1,13 (150 votações)
-- Administração Pública: 1,07 (319 votações)
-- Meio Ambiente e Desenvolvimento Sustentável: 1,05 (116 votações)
+- Administração Pública: 1,06 (319 votações)
+- Meio Ambiente e Desenvolvimento Sustentável: 1,04 (116 votações)
 
 Votações em que votar Sim mais aproxima do lado positivo:
 
 - 2025-04-29 · PL 3469/2024 · Altera a Lei nº 7.565, de 19 de dezembro de 1986 – Código Brasileiro de Aeronáutica, e a Lei nº 7.957, de 20 de dezembro de 1989, para dispo
 - 2025-11-05 · PL 2809/2024 · Altera a Lei nº 7.797, de 10 de julho de 1989, a Lei nº 9.795, de 27 de abril de 1999, e a Lei nº 12.187, de 29 de dezembro de 2009, para in
-- 2025-11-03 · PL 2947/2025 · Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para atribuir à Comissão Intern
 - 2025-05-26 · PL 1708/2025 · Autoriza o Banco do Nordeste do Brasil S.A. a constituir subsidiárias integrais ou controladas.
+- 2025-11-03 · PL 2947/2025 · Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para atribuir à Comissão Intern
 - 2024-05-28 · PL 914/2024 · Institui o Programa Mobilidade Verde e Inovação - Programa Mover.
 
 Votações em que votar Sim mais aproxima do lado negativo:
@@ -39,12 +39,12 @@ Votações em que votar Sim mais aproxima do lado negativo:
 
 Peso relativo (1 = média das votações; acima de 1 = o tema define mais esta dimensão).
 
-- Estrutura Fundiária: 4,01 (45 votações)
-- Direito Penal e Processual Penal: 2,40 (88 votações)
-- Agricultura, Pecuária, Pesca e Extrativismo: 1,86 (40 votações)
-- Defesa e Segurança: 1,85 (78 votações)
-- Política, Partidos e Eleições: 1,47 (44 votações)
-- Meio Ambiente e Desenvolvimento Sustentável: 1,30 (116 votações)
+- Estrutura Fundiária: 4,06 (45 votações)
+- Direito Penal e Processual Penal: 2,43 (88 votações)
+- Agricultura, Pecuária, Pesca e Extrativismo: 1,88 (40 votações)
+- Defesa e Segurança: 1,85 (79 votações)
+- Política, Partidos e Eleições: 1,49 (44 votações)
+- Meio Ambiente e Desenvolvimento Sustentável: 1,31 (116 votações)
 
 Votações em que votar Sim mais aproxima do lado positivo:
 
@@ -57,7 +57,7 @@ Votações em que votar Sim mais aproxima do lado positivo:
 Votações em que votar Sim mais aproxima do lado negativo:
 
 - 2023-04-26 · MPV 1153/2022 · Dispõe sobre a prorrogação da exigência do exame toxicológico periódico, altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Có
-- 2025-06-10 · PL 4497/2024 · Dispõe sobre a ratificação dos registros imobiliários decorrentes de alienações e concessões de terras públicas situadas nas faixas de front
 - 2025-11-05 · PL 4357/2023 · Altera o art. 2º da Lei nº 8.629, de 25 de fevereiro de 1993.
+- 2025-06-10 · PL 4497/2024 · Dispõe sobre a ratificação dos registros imobiliários decorrentes de alienações e concessões de terras públicas situadas nas faixas de front
 - 2023-11-29 · PL 7082/2017 · Dispõe sobre a pesquisa clínica com seres humanos e institui o Sistema Nacional de Ética em Pesquisa Clínica com Seres Humanos.
 - 2023-10-31 · PL 3780/2023 · Altera o Decreto-Lei nº 2.848, de 07 de dezembro de 1940 – Código Penal, para aumentar as penas cominadas aos crimes de furto e roubo.

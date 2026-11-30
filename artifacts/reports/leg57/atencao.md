@@ -56,72 +56,72 @@ Média de encontros por deputado, por partido (8+ deputados):
 
 ## Wikipédia
 
-- 192 de 629 deputados com verbete identificado.
+- 229 de 629 deputados com verbete identificado.
 
 | Deputado | Partido | Visitas por mês |
 | --- | --- | --- |
-| Erika Hilton | PSOL | 28.704 |
-| Eduardo Bolsonaro | PL | 12.082 |
-| Carla Zambelli | PL | 9.089 |
-| Duda Salabert | PDT | 6.886 |
-| Aécio Neves | PSDB | 6.048 |
-| Arthur Lira | PP | 5.431 |
-| Celso Russomanno | REPUBLICANOS | 5.306 |
-| Delegado Paulo Bilynskyj | PL | 4.027 |
-| Chiquinho Brazão | UNIÃO | 3.972 |
-| Caroline de Toni | PL | 3.795 |
-| Alfredo Gaspar | UNIÃO | 3.703 |
-| André Janones | AVANTE | 3.088 |
-| Amom Mandel | CIDADANIA | 2.834 |
-| André Fernandes | PL | 2.650 |
-| Bandeira de Mello | PSB | 2.201 |
+| Erika Hilton | PSOL | 28.560 |
+| Eduardo Bolsonaro | PL | 12.021 |
+| Carla Zambelli | PL | 9.044 |
+| Deltan Dallagnol | PODE | 7.612 |
+| Duda Salabert | PDT | 6.852 |
+| Aécio Neves | PSDB | 6.018 |
+| Arthur Lira | PP | 5.404 |
+| Celso Russomanno | REPUBLICANOS | 5.279 |
+| Delegado Paulo Bilynskyj | PL | 4.006 |
+| Chiquinho Brazão | UNIÃO | 3.952 |
+| Caroline de Toni | PL | 3.776 |
+| Alfredo Gaspar | UNIÃO | 3.684 |
+| André Janones | AVANTE | 3.073 |
+| Amom Mandel | CIDADANIA | 2.820 |
+| André Fernandes | PL | 2.636 |
 
 ## Discursos
 
-- 53.026 discursos; mediana de 28 por deputado.
+- 53.398 discursos; mediana de 28 por deputado.
 
 | Deputado | Partido | Discursos | Palavras |
 | --- | --- | --- | --- |
-| Cabo Gilberto Silva | PL | 1857 | 473.127 |
-| Erika Kokay | PT | 1242 | 422.894 |
-| Luiz Lima | PL | 1199 | 400.263 |
-| Chico Alencar | PSOL | 1121 | 324.150 |
-| Adriana Ventura | NOVO | 1044 | 335.246 |
-| Marcel van Hattem | NOVO | 1010 | 354.249 |
-| Gilson Marques | NOVO | 858 | 224.712 |
-| Bibo Nunes | PL | 836 | 177.383 |
-| Pompeo de Mattos | PDT | 752 | 266.927 |
-| Bohn Gass | PT | 690 | 217.703 |
-| Otoni de Paula | MDB | 684 | 191.775 |
-| Duarte Jr. | PSB | 660 | 291.358 |
+| Cabo Gilberto Silva | PL | 1885 | 479.150 |
+| Erika Kokay | PT | 1247 | 424.727 |
+| Luiz Lima | PL | 1207 | 402.441 |
+| Chico Alencar | PSOL | 1130 | 326.420 |
+| Adriana Ventura | NOVO | 1047 | 336.588 |
+| Marcel van Hattem | NOVO | 1017 | 357.872 |
+| Gilson Marques | NOVO | 866 | 226.262 |
+| Bibo Nunes | PL | 840 | 178.837 |
+| Pompeo de Mattos | PDT | 761 | 269.173 |
+| Bohn Gass | PT | 693 | 218.542 |
+| Otoni de Paula | MDB | 693 | 194.682 |
+| Duarte Jr. | PSB | 665 | 294.628 |
 | Helder Salomão | PT | 642 | 182.050 |
-| Laura Carneiro | PSD | 603 | 233.032 |
-| Bia Kicis | PL | 583 | 206.325 |
+| Laura Carneiro | PSD | 607 | 235.672 |
+| Bia Kicis | PL | 588 | 207.192 |
 
 ## Correlações (Spearman; dentro = descontada a mediana do partido)
 
 | Atenção | Com | Todos | Dentro do partido | n |
 | --- | --- | --- | --- | --- |
 | encontros | apoio_gov | 0,48* | 0,14* | 629 |
-| encontros | disciplina | 0,23* | 0,03 | 616 |
+| encontros | disciplina | 0,24* | 0,03 | 616 |
 | encontros | extremidade | -0,14* | -0,04 | 522 |
-| encontros | pago | 0,28* | 0,22* | 543 |
-| visitas_mes | apoio_gov | -0,11 | -0,02 | 192 |
-| visitas_mes | disciplina | -0,09 | -0,01 | 190 |
-| visitas_mes | extremidade | 0,19 | 0,12 | 164 |
-| visitas_mes | pago | -0,10 | -0,04 | 177 |
+| encontros | pago | 0,29* | 0,22* | 543 |
+| visitas_mes | apoio_gov | -0,15 | -0,06 | 229 |
+| visitas_mes | disciplina | -0,08 | -0,02 | 227 |
+| visitas_mes | extremidade | 0,21* | 0,07 | 195 |
+| visitas_mes | pago | -0,15 | -0,08 | 211 |
 | discursos | apoio_gov | 0,01 | -0,18* | 629 |
-| discursos | disciplina | 0,06 | -0,10 | 616 |
-| discursos | extremidade | 0,41* | 0,24* | 522 |
-| discursos | pago | -0,10 | -0,02 | 543 |
+| discursos | disciplina | 0,07 | -0,08 | 616 |
+| discursos | extremidade | 0,41* | 0,25* | 522 |
+| discursos | pago | -0,10 | -0,03 | 543 |
 | palavras | apoio_gov | 0,03 | -0,18* | 629 |
-| palavras | disciplina | 0,06 | -0,10 | 616 |
+| palavras | disciplina | 0,07 | -0,09 | 616 |
 | palavras | extremidade | 0,38* | 0,22* | 522 |
 | palavras | pago | -0,10 | -0,03 | 543 |
-| encontros | visitas_mes | 0,03 | -0,02 | 192 |
+| encontros | visitas_mes | 0,00 | -0,03 | 229 |
 | encontros | discursos | 0,33* | 0,28* | 629 |
 | encontros | palavras | 0,34* | 0,30* | 629 |
-| visitas_mes | discursos | 0,15 | 0,06 | 192 |
-| visitas_mes | palavras | 0,19* | 0,07 | 192 |
+| visitas_mes | discursos | 0,14 | 0,07 | 229 |
+| visitas_mes | palavras | 0,18* | 0,09 | 229 |
 
 \* p < 0,01.

@@ -11,9 +11,9 @@
   "autores_ligados": 92,
   "autores_total": 656,
   "empenhado": 8618737083.710001,
-  "pago": 8082702219.740001,
-  "execucao_mediana": 0.9626558008919707,
-  "conexao_mediana": 0.4737884127759211,
+  "pago": 8086405148.14,
+  "execucao_mediana": 0.9628531789142741,
+  "conexao_mediana": 0.47378841277592115,
   "frac_base_mediana": 0.0014087122109077308,
   "tempo": {
     "spearman": 0.0403481241948609,
@@ -24,36 +24,36 @@
   "necessidade": [
     {
       "indicador": "pib_per_capita",
-      "spearman": 0.03615544117826114,
-      "p": 0.0069622361922286125,
+      "spearman": 0.035486479235445324,
+      "p": 0.008080631718682382,
       "n": 5570
     },
     {
       "indicador": "alfabetizacao",
-      "spearman": -0.028169824429651803,
-      "p": 0.03552456759973746,
+      "spearman": -0.02861358875352094,
+      "p": 0.03272348276384913,
       "n": 5570
     },
     {
       "indicador": "pop_2022",
-      "spearman": -0.020428216143109135,
-      "p": 0.12740274258719064,
+      "spearman": -0.020366534406225312,
+      "p": 0.12855609969441228,
       "n": 5570
     },
     {
       "indicador": "urbanizacao",
-      "spearman": -0.09462926480720837,
-      "p": 1.476154884588945e-12,
+      "spearman": -0.09470863584399879,
+      "p": 1.4139918030437774e-12,
       "n": 5570
     },
     {
       "indicador": "densidade",
-      "spearman": -0.06068687874371152,
-      "p": 5.832544067410903e-06,
+      "spearman": -0.06023659793675204,
+      "p": 6.8376676029592316e-06,
       "n": 5570
     }
   ],
-  "execucao_apoio_dentro": 0.0021328057988226345,
-  "execucao_apoio_dentro_p": 0.9857120910169441,
-  "necessidade_pib": 0.03615544117826114
+  "execucao_apoio_dentro": 0.0022564467146964106,
+  "execucao_apoio_dentro_p": 0.9848839007734015,
+  "necessidade_pib": 0.035486479235445324
 }

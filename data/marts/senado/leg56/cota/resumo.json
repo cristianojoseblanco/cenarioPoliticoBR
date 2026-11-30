@@ -2,43 +2,43 @@
   "casa": "senado",
   "legislatura": "56",
   "parlamentares": 108,
-  "total_real": 131951923.09484905,
-  "mediana_por_mes_real": 33707.98095595378,
+  "total_real": 132136584.66590084,
+  "mediana_por_mes_real": 33755.15396089616,
   "categorias": [
     {
       "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-      "valor_real": 32792531.45851012
+      "valor_real": 32838423.327577766
     },
     {
       "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-      "valor_real": 30727081.90670034
+      "valor_real": 30770083.25966015
     },
     {
       "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-      "valor_real": 23974073.302566025
+      "valor_real": 24007624.083310463
     },
     {
       "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
-      "valor_real": 21843960.328893345
+      "valor_real": 21874530.09959253
     },
     {
       "categoria": "Divulgação da atividade parlamentar",
-      "valor_real": 17310165.683217548
+      "valor_real": 17334390.58510042
     },
     {
       "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos. ",
-      "valor_real": 5111880.123309175
+      "valor_real": 5119034.000209627
     },
     {
       "categoria": "Serviços de Segurança Privada",
-      "valor_real": 192230.2916525175
+      "valor_real": 192499.31044987732
     }
   ],
   "eleitoral": {
     "ano_eleicao": 2022,
     "parlamentares": 58,
-    "total_antes": 2395733.232401076,
-    "total_eleicao": 2172148.756004987,
+    "total_antes": 2399085.9676408498,
+    "total_eleicao": 2175188.593488475,
     "aumentaram": 28,
     "mediana_razao": 0.4593296858709252
   },
@@ -67,5 +67,5 @@
     }
   },
   "patrimonio": {},
-  "ipca_ate": "202609"
+  "ipca_ate": "202610"
 }

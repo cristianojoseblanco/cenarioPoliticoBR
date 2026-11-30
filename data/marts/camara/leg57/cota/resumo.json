@@ -2,47 +2,47 @@
   "casa": "camara",
   "legislatura": "57",
   "parlamentares": 642,
-  "total_real": 951743619.8162009,
-  "mediana_por_mes_real": 40995.046852479005,
+  "total_real": 958653036.4914714,
+  "mediana_por_mes_real": 41148.90638924365,
   "categorias": [
     {
       "categoria": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
-      "valor_real": 384127459.0371365
+      "valor_real": 388075587.83667433
     },
     {
       "categoria": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
-      "valor_real": 171962122.34585088
+      "valor_real": 173061126.71040097
     },
     {
       "categoria": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-      "valor_real": 132219767.31635973
+      "valor_real": 133117252.95895925
     },
     {
       "categoria": "PASSAGEM AÉREA - SIGEPA",
-      "valor_real": 119293597.16741487
+      "valor_real": 119460543.90492864
     },
     {
       "categoria": "COMBUSTÍVEIS E LUBRIFICANTES.",
-      "valor_real": 90627772.62622105
+      "valor_real": 91112469.67261733
     },
     {
       "categoria": "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.",
-      "valor_real": 15240491.045210285
+      "valor_real": 15296669.595567923
     },
     {
       "categoria": "TELEFONIA",
-      "valor_real": 11770088.415036839
+      "valor_real": 11846198.094236672
     },
     {
       "categoria": "LOCAÇÃO OU FRETAMENTO DE AERONAVES",
-      "valor_real": 9229639.998301936
+      "valor_real": 9322775.373347314
     }
   ],
   "eleitoral": {
     "ano_eleicao": 2026,
     "parlamentares": 552,
-    "total_antes": 50541457.47635072,
-    "total_eleicao": 51622373.70193544,
+    "total_antes": 50612188.275280565,
+    "total_eleicao": 51694617.20097385,
     "aumentaram": 269,
     "mediana_razao": 0.9390208329710675
   },
@@ -51,58 +51,58 @@
       "quartil": "1º (menos)",
       "candidatos": 125,
       "reeleitos": 84,
-      "gasto_mes": 6343.917151810046,
+      "gasto_mes": 6352.7952164899625,
       "taxa": 0.672
     },
     {
       "quartil": "2º",
       "candidatos": 124,
-      "reeleitos": 75,
-      "gasto_mes": 12611.560647134393,
-      "taxa": 0.6048387096774194
+      "reeleitos": 74,
+      "gasto_mes": 12724.253270694746,
+      "taxa": 0.5967741935483871
     },
     {
       "quartil": "3º",
       "candidatos": 124,
-      "reeleitos": 71,
-      "gasto_mes": 18884.42236972767,
-      "taxa": 0.5725806451612904
+      "reeleitos": 73,
+      "gasto_mes": 19078.45806614275,
+      "taxa": 0.5887096774193549
     },
     {
       "quartil": "4º (mais)",
       "candidatos": 125,
-      "reeleitos": 70,
-      "gasto_mes": 26959.31923090605,
-      "taxa": 0.56
+      "reeleitos": 69,
+      "gasto_mes": 26997.047746920827,
+      "taxa": 0.552
     }
   ],
   "rede": {
     "todos": {
-      "pares": 175747,
-      "ligados": 47711,
-      "conc_com": 0.6538006067276001,
-      "conc_sem": 0.659229040145874,
-      "spearman": -0.007247289600471761
+      "pares": 177033,
+      "ligados": 47938,
+      "conc_com": 0.6525776386260986,
+      "conc_sem": 0.6585471034049988,
+      "spearman": -0.007984399945172095
     },
     "mesmo partido": {
-      "pares": 16974,
-      "ligados": 5302,
-      "conc_com": 0.8440467119216919,
-      "conc_sem": 0.8131913542747498,
-      "spearman": 0.0947055304412302
+      "pares": 17101,
+      "ligados": 5331,
+      "conc_com": 0.8433061242103577,
+      "conc_sem": 0.8126038908958435,
+      "spearman": 0.09328434193448042
     },
     "partidos diferentes": {
-      "pares": 158773,
-      "ligados": 42409,
-      "conc_com": 0.6300159096717834,
-      "conc_sem": 0.6437856554985046,
-      "spearman": -0.02913032237893108
+      "pares": 159932,
+      "ligados": 42607,
+      "conc_com": 0.6287136077880859,
+      "conc_sem": 0.6430922150611877,
+      "spearman": -0.029883006733810148
     }
   },
   "patrimonio": {
     "2018-2022": {
       "n": 345,
-      "mediana_razao_real": 0.9827301783322141,
+      "mediana_razao_real": 0.982730178332214,
       "aumentaram": 170
     },
     "2022-2026": {
@@ -111,5 +111,5 @@
       "aumentaram": 325
     }
   },
-  "ipca_ate": "202609"
+  "ipca_ate": "202610"
 }

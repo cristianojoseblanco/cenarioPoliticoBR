@@ -2,47 +2,47 @@
   "casa": "camara",
   "legislatura": "56",
   "parlamentares": 595,
-  "total_real": 1092078858.117268,
-  "mediana_por_mes_real": 45374.37371961473,
+  "total_real": 1093607179.8947947,
+  "mediana_por_mes_real": 45437.87338631175,
   "categorias": [
     {
       "categoria": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
-      "valor_real": 292512470.83607584
+      "valor_real": 292921830.63281024
     },
     {
       "categoria": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
-      "valor_real": 147043782.83027282
+      "valor_real": 147249564.8705339
     },
     {
       "categoria": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-      "valor_real": 131857215.75778922
+      "valor_real": 132041744.78961578
     },
     {
       "categoria": "PASSAGEM AÉREA - SIGEPA",
-      "valor_real": 126297788.18702845
+      "valor_real": 126474537.01675346
     },
     {
       "categoria": "PASSAGEM AÉREA - RPA",
-      "valor_real": 122788771.40614983
+      "valor_real": 122960609.50372024
     },
     {
       "categoria": "CONSULTORIAS, PESQUISAS E TRABALHOS TÉCNICOS.",
-      "valor_real": 118607508.45262264
+      "valor_real": 118773495.03573331
     },
     {
       "categoria": "COMBUSTÍVEIS E LUBRIFICANTES.",
-      "valor_real": 81060355.51789692
+      "valor_real": 81173796.32458518
     },
     {
       "categoria": "TELEFONIA",
-      "valor_real": 23169621.48158796
+      "valor_real": 23202046.463377647
     }
   ],
   "eleitoral": {
     "ano_eleicao": 2022,
     "parlamentares": 522,
-    "total_antes": 37465788.14112432,
-    "total_eleicao": 35925670.58747398,
+    "total_antes": 37518220.0506908,
+    "total_eleicao": 35975947.16257931,
     "aumentaram": 250,
     "mediana_razao": 0.8957455378706266
   },
@@ -51,28 +51,28 @@
       "quartil": "1º (menos)",
       "candidatos": 121,
       "reeleitos": 70,
-      "gasto_mes": 2471.977099676463,
+      "gasto_mes": 2475.4365352354434,
       "taxa": 0.5785123966942148
     },
     {
       "quartil": "2º",
       "candidatos": 121,
       "reeleitos": 72,
-      "gasto_mes": 8242.575680936754,
+      "gasto_mes": 8254.110844192093,
       "taxa": 0.5950413223140496
     },
     {
       "quartil": "3º",
       "candidatos": 120,
       "reeleitos": 73,
-      "gasto_mes": 12898.440830461252,
+      "gasto_mes": 12916.49169544303,
       "taxa": 0.6083333333333333
     },
     {
       "quartil": "4º (mais)",
       "candidatos": 121,
       "reeleitos": 75,
-      "gasto_mes": 21016.55986148016,
+      "gasto_mes": 21045.971717488766,
       "taxa": 0.6198347107438017
     }
   ],
@@ -102,14 +102,14 @@
   "patrimonio": {
     "2018-2022": {
       "n": 463,
-      "mediana_razao_real": 0.98465876755589,
+      "mediana_razao_real": 0.9846587675558899,
       "aumentaram": 229
     },
     "2022-2026": {
       "n": 347,
-      "mediana_razao_real": 1.132580673731594,
+      "mediana_razao_real": 1.1325806737315942,
       "aumentaram": 218
     }
   },
-  "ipca_ate": "202609"
+  "ipca_ate": "202610"
 }

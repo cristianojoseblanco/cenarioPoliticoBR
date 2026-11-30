@@ -7,53 +7,53 @@
     2026,
     2027
   ],
-  "emendas": 15450,
+  "emendas": 15478,
   "autores_ligados": 543,
   "autores_total": 647,
-  "empenhado": 55699265541.0,
-  "pago": 49018397037.61,
-  "execucao_mediana": 0.8979519991191373,
-  "conexao_mediana": 1.4073303654378924,
+  "empenhado": 55774169796.75,
+  "pago": 49267320445.1,
+  "execucao_mediana": 0.9004392357214732,
+  "conexao_mediana": 1.410632301134478,
   "frac_base_mediana": 0.3778161861349783,
   "tempo": {
-    "spearman": 0.0008660515691954893,
-    "p": 0.9062383102201386,
-    "n": 18499,
-    "apoio_meses_com_pagamento": -0.0013118007511315388
+    "spearman": 0.005124934528192102,
+    "p": 0.48004332088772217,
+    "n": 18992,
+    "apoio_meses_com_pagamento": -0.0012084388128354635
   },
   "necessidade": [
     {
       "indicador": "pib_per_capita",
-      "spearman": -0.11997849395959659,
-      "p": 2.593279728499957e-19,
+      "spearman": -0.11809969394433607,
+      "p": 9.313988426693648e-19,
       "n": 5570
     },
     {
       "indicador": "alfabetizacao",
-      "spearman": -0.19460927905606265,
-      "p": 1.1408906214953939e-48,
+      "spearman": -0.1927284434437152,
+      "p": 9.475078781017084e-48,
       "n": 5570
     },
     {
       "indicador": "pop_2022",
-      "spearman": -0.5839336918903021,
+      "spearman": -0.5875077262530739,
       "p": 0.0,
       "n": 5570
     },
     {
       "indicador": "urbanizacao",
-      "spearman": -0.3246820889915818,
-      "p": 6.711907020249002e-137,
+      "spearman": -0.32519382847108114,
+      "p": 2.3801153852193925e-137,
       "n": 5570
     },
     {
       "indicador": "densidade",
-      "spearman": -0.29200318605891035,
-      "p": 6.424198118474367e-110,
+      "spearman": -0.29375288859436555,
+      "p": 2.8169972057003838e-111,
       "n": 5570
     }
   ],
-  "execucao_apoio_dentro": 0.2678124912210284,
-  "execucao_apoio_dentro_p": 3.5712818409408665e-10,
-  "necessidade_pib": -0.11997849395959659
+  "execucao_apoio_dentro": 0.26910650009894715,
+  "execucao_apoio_dentro_p": 2.8061085366374355e-10,
+  "necessidade_pib": -0.11809969394433607
 }

@@ -3,12 +3,12 @@
   "dataset": "deputados",
   "ano": null,
   "url": "https://dadosabertos.camara.leg.br/arquivos/deputados/csv/deputados.csv",
-  "coletado_em": "2026-11-23T21:22:58+00:00",
-  "sha256": "098094ff27798f47bd9340a3a0f32d61894254bffb7c0675ff3cd96733b658dd",
+  "coletado_em": "2026-11-30T22:32:15+00:00",
+  "sha256": "02cbb2ce2a7fe9f36dd689d0349b35a7d9b0e2dd2cb63e3f9a98ac79543f9d88",
   "linhas": 7890,
-  "bytes_csv": 1373410,
-  "bytes_parquet": 263721,
-  "segundos": 2.2,
+  "bytes_csv": 1373446,
+  "bytes_parquet": 263718,
+  "segundos": 2.1,
   "versao_esquema": 1,
   "transformacao": "csv -> parquet, todas as colunas como texto, sem filtros"
 }

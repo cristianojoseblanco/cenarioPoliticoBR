@@ -15,16 +15,16 @@
   "eleitos_media": 178,
   "qp_vs_media": {
     "0.0": {
-      "apoio_gov": 0.8040865384615384,
-      "disciplina": 0.9454022988505747,
-      "imprevisibilidade": 0.028153153153153154,
-      "participacao": 0.8235815602836879
+      "apoio_gov": 0.806872037914692,
+      "disciplina": 0.9468085106382979,
+      "imprevisibilidade": 0.02771855010660981,
+      "participacao": 0.8245614035087719
     },
     "1.0": {
-      "apoio_gov": 0.8235870658848836,
-      "disciplina": 0.9581151832460733,
-      "imprevisibilidade": 0.02560006553616777,
-      "participacao": 0.8071808510638298
+      "apoio_gov": 0.8224852071005917,
+      "disciplina": 0.9563310450038138,
+      "imprevisibilidade": 0.026096033402922755,
+      "participacao": 0.8070175438596491
     }
   }
 }
