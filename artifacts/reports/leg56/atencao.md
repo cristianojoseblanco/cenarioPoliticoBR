@@ -3,25 +3,25 @@
 
 ## Wikipédia
 
-- 117 de 593 deputados com verbete identificado.
+- 131 de 593 deputados com verbete identificado.
 
 | Deputado | Partido | Visitas por mês |
 | --- | --- | --- |
 | Eduardo Bolsonaro | PSL | 16.504 |
 | Carla Zambelli | PSL | 13.557 |
+| Gleisi Hoffmann | PT | 9.754 |
 | Aécio Neves | PSDB | 8.211 |
 | Arthur Lira | PP | 7.589 |
 | Celso Russomanno | REPUBLICANOS | 7.120 |
 | André Janones | AVANTE | 6.947 |
 | Bia Kicis | PSL | 4.231 |
+| Helio Lopes | PSL | 4.125 |
 | Baleia Rossi | MDB | 3.756 |
 | Alexandre Padilha | PT | 2.806 |
+| Glauber Braga | PSOL | 2.771 |
 | Danrlei de Deus Hinterholz | PSD | 2.263 |
 | Felipe Francischini | PSL | 1.395 |
 | Carlos Jordy | PSL | 1.294 |
-| Fernanda Melchionna | PSOL | 1.288 |
-| Erika Kokay | PT | 1.008 |
-| Filipe Barros | PSL | 989 |
 
 ## Discursos
 
@@ -49,10 +49,10 @@
 
 | Atenção | Com | Todos | Dentro do partido | n |
 | --- | --- | --- | --- | --- |
-| visitas_mes | apoio_gov | -0,09 | -0,30* | 117 |
-| visitas_mes | disciplina | -0,01 | -0,09 | 117 |
-| visitas_mes | extremidade | 0,15 | 0,05 | 115 |
-| visitas_mes | pago | -0,11 | -0,02 | 116 |
+| visitas_mes | apoio_gov | -0,12 | -0,28* | 131 |
+| visitas_mes | disciplina | 0,01 | -0,05 | 131 |
+| visitas_mes | extremidade | 0,19 | 0,06 | 128 |
+| visitas_mes | pago | -0,17 | -0,10 | 130 |
 | discursos | apoio_gov | -0,36* | -0,14* | 593 |
 | discursos | disciplina | 0,01 | -0,07 | 591 |
 | discursos | extremidade | 0,30* | 0,06 | 520 |
@@ -61,7 +61,7 @@
 | palavras | disciplina | 0,02 | -0,07 | 591 |
 | palavras | extremidade | 0,30* | 0,04 | 520 |
 | palavras | pago | -0,05 | 0,04 | 546 |
-| visitas_mes | discursos | 0,23 | 0,14 | 117 |
-| visitas_mes | palavras | 0,23 | 0,15 | 117 |
+| visitas_mes | discursos | 0,26* | 0,12 | 131 |
+| visitas_mes | palavras | 0,25* | 0,09 | 131 |
 
 \* p < 0,01.

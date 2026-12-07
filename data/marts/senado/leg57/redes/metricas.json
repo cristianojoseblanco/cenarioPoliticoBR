@@ -17,9 +17,9 @@
     }
   },
   "votacoes": {
-    "votacoes_total": 189,
+    "votacoes_total": 191,
     "sem_voto_com_valor": 0,
-    "abaixo_minoria": 73,
+    "abaixo_minoria": 75,
     "incluidas": 116
   },
   "deputados_na_matriz": 104,
@@ -53,9 +53,9 @@
     "minoria=0.0": {
       "ari_vs_principal": 0.49331459439618847,
       "comunidades": 3,
-      "modularidade": 0.5358029196112146,
-      "deputados": 82,
-      "votacoes": 189
+      "modularidade": 0.5333532445345865,
+      "deputados": 83,
+      "votacoes": 191
     },
     "minoria=0.1": {
       "ari_vs_principal": 0.6533829178703987,

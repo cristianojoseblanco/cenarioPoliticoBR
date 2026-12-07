@@ -2,20 +2,20 @@
   "casa": "camara",
   "legislatura": "57",
   "parlamentares": 642,
-  "total_real": 958653036.4914714,
-  "mediana_por_mes_real": 41148.90638924365,
+  "total_real": 964405135.4070373,
+  "mediana_por_mes_real": 41242.18092517514,
   "categorias": [
     {
       "categoria": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
-      "valor_real": 388075587.83667433
+      "valor_real": 391047830.50667435
     },
     {
       "categoria": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
-      "valor_real": 173061126.71040097
+      "valor_real": 174150029.62954938
     },
     {
       "categoria": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-      "valor_real": 133117252.95895925
+      "valor_real": 133972680.76574683
     },
     {
       "categoria": "PASSAGEM AÉREA - SIGEPA",
@@ -23,19 +23,19 @@
     },
     {
       "categoria": "COMBUSTÍVEIS E LUBRIFICANTES.",
-      "valor_real": 91112469.67261733
+      "valor_real": 91615663.10376751
     },
     {
       "categoria": "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.",
-      "valor_real": 15296669.595567923
+      "valor_real": 15345144.953071084
     },
     {
       "categoria": "TELEFONIA",
-      "valor_real": 11846198.094236672
+      "valor_real": 11947592.143021123
     },
     {
       "categoria": "LOCAÇÃO OU FRETAMENTO DE AERONAVES",
-      "valor_real": 9322775.373347314
+      "valor_real": 9351275.373347314
     }
   ],
   "eleitoral": {
@@ -51,52 +51,52 @@
       "quartil": "1º (menos)",
       "candidatos": 125,
       "reeleitos": 84,
-      "gasto_mes": 6352.7952164899625,
+      "gasto_mes": 6393.627343459273,
       "taxa": 0.672
     },
     {
       "quartil": "2º",
       "candidatos": 124,
       "reeleitos": 74,
-      "gasto_mes": 12724.253270694746,
+      "gasto_mes": 12870.520863021775,
       "taxa": 0.5967741935483871
     },
     {
       "quartil": "3º",
       "candidatos": 124,
-      "reeleitos": 73,
-      "gasto_mes": 19078.45806614275,
-      "taxa": 0.5887096774193549
+      "reeleitos": 74,
+      "gasto_mes": 19225.858577782838,
+      "taxa": 0.5967741935483871
     },
     {
       "quartil": "4º (mais)",
       "candidatos": 125,
-      "reeleitos": 69,
-      "gasto_mes": 26997.047746920827,
-      "taxa": 0.552
+      "reeleitos": 68,
+      "gasto_mes": 26962.110916403864,
+      "taxa": 0.544
     }
   ],
   "rede": {
     "todos": {
-      "pares": 177033,
-      "ligados": 47938,
-      "conc_com": 0.6525776386260986,
-      "conc_sem": 0.6585471034049988,
-      "spearman": -0.007984399945172095
+      "pares": 177999,
+      "ligados": 47678,
+      "conc_com": 0.652924656867981,
+      "conc_sem": 0.6585472822189331,
+      "spearman": -0.007266193235631418
     },
     "mesmo partido": {
-      "pares": 17101,
-      "ligados": 5331,
-      "conc_com": 0.8433061242103577,
-      "conc_sem": 0.8126038908958435,
-      "spearman": 0.09328434193448042
+      "pares": 17146,
+      "ligados": 5305,
+      "conc_com": 0.8431625962257385,
+      "conc_sem": 0.812208890914917,
+      "spearman": 0.0921570529348418
     },
     "partidos diferentes": {
-      "pares": 159932,
-      "ligados": 42607,
-      "conc_com": 0.6287136077880859,
-      "conc_sem": 0.6430922150611877,
-      "spearman": -0.029883006733810148
+      "pares": 160853,
+      "ligados": 42373,
+      "conc_com": 0.6291073560714722,
+      "conc_sem": 0.6431901454925537,
+      "spearman": -0.0291046407634491
     }
   },
   "patrimonio": {

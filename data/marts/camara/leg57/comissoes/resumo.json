@@ -1,11 +1,11 @@
 {
   "legislatura": "57",
   "pivos": {
-    "votacoes": 1140,
-    "apertadas": 61,
+    "votacoes": 1149,
+    "apertadas": 62,
     "decisivas": 16,
     "gov_venceu_apertadas": 0.8605,
-    "gov_venceu_todas": 0.856,
+    "gov_venceu_todas": 0.8571,
     "margem_votos": 20
   },
   "urgencia": {
@@ -27,8 +27,8 @@
       },
       {
         "ano": 2026,
-        "req": 34,
-        "votacoes": 138
+        "req": 36,
+        "votacoes": 147
       }
     ],
     "merito_urgencia_ano": [
@@ -49,20 +49,20 @@
       },
       {
         "ano": 2026,
-        "urgencia": 85,
-        "merito": 104
+        "urgencia": 90,
+        "merito": 111
       }
     ],
     "tempo_ate_votar": [
       {
         "grupo": "Urgência",
-        "proposicoes": 274,
+        "proposicoes": 277,
         "mediana_dias": 174.0
       },
       {
         "grupo": "Sem urgência",
-        "proposicoes": 33,
-        "mediana_dias": 813.0
+        "proposicoes": 34,
+        "mediana_dias": 811.0
       }
     ],
     "tempo_por_tipo": [
@@ -81,28 +81,28 @@
       {
         "tipo": "PEC",
         "urgencia": 0.0,
-        "proposicoes": 17,
-        "mediana_dias": 1553.0
+        "proposicoes": 18,
+        "mediana_dias": 1361.0
       },
       {
         "tipo": "PL",
-        "urgencia": 0.9457,
-        "proposicoes": 184,
+        "urgencia": 0.9462,
+        "proposicoes": 186,
         "mediana_dias": 316.0
       },
       {
         "tipo": "PLP",
-        "urgencia": 0.9811,
-        "proposicoes": 53,
-        "mediana_dias": 147.0
+        "urgencia": 0.9815,
+        "proposicoes": 54,
+        "mediana_dias": 155.0
       }
     ],
     "relatorias": {
-      "proposicoes_com_relator": 288,
-      "proposicoes_merito": 310,
-      "apoio_gov_relatores": 0.7861,
-      "apoio_gov_plenario": 0.7149,
-      "relatores": 181
+      "proposicoes_com_relator": 292,
+      "proposicoes_merito": 314,
+      "apoio_gov_relatores": 0.7886,
+      "apoio_gov_plenario": 0.7152,
+      "relatores": 182
     }
   },
   "comissoes": {
@@ -111,7 +111,7 @@
       {
         "partido": "PL",
         "n": 20,
-        "deputados": 108.0
+        "deputados": 109.0
       },
       {
         "partido": "PT",
@@ -255,231 +255,231 @@
         "presidentes": []
       }
     ],
-    "apoio_gov_plenario": 0.7149,
+    "apoio_gov_plenario": 0.7152,
     "comissoes": [
       {
         "sigla": "CSPCCO",
         "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
         "titulares": 87,
-        "apoio_gov": 0.5358,
-        "diferenca": -0.1791
+        "apoio_gov": 0.5364,
+        "diferenca": -0.1788
       },
       {
         "sigla": "CAPADR",
         "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
         "titulares": 104,
-        "apoio_gov": 0.596,
-        "diferenca": -0.1189
+        "apoio_gov": 0.5965,
+        "diferenca": -0.1187
       },
       {
         "sigla": "CREDN",
         "nome": "Comissão de Relações Exteriores e de Defesa Nacional",
         "titulares": 89,
-        "apoio_gov": 0.6322,
-        "diferenca": -0.0826
+        "apoio_gov": 0.6329,
+        "diferenca": -0.0823
       },
       {
         "sigla": "CPASF",
         "nome": "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
         "titulares": 48,
-        "apoio_gov": 0.6433,
-        "diferenca": -0.0715
+        "apoio_gov": 0.6442,
+        "diferenca": -0.071
       },
       {
         "sigla": "CCJC",
         "nome": "Comissão de Constituição e Justiça e de Cidadania",
         "titulares": 153,
-        "apoio_gov": 0.6805,
-        "diferenca": -0.0343
+        "apoio_gov": 0.6819,
+        "diferenca": -0.0333
       },
       {
         "sigla": "CDHMIR",
         "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
         "titulares": 45,
-        "apoio_gov": 0.6932,
-        "diferenca": -0.0217
+        "apoio_gov": 0.6937,
+        "diferenca": -0.0214
       },
       {
         "sigla": "CSAUDE",
         "nome": "Comissão de Saúde",
         "titulares": 118,
-        "apoio_gov": 0.6952,
-        "diferenca": -0.0196
+        "apoio_gov": 0.696,
+        "diferenca": -0.0192
       },
       {
         "sigla": "MERCOSUL",
         "nome": "Representação Brasileira no Parlamento do Mercosul",
         "titulares": 42,
-        "apoio_gov": 0.7039,
-        "diferenca": -0.011
+        "apoio_gov": 0.7044,
+        "diferenca": -0.0108
       },
       {
         "sigla": "CESPO",
         "nome": "Comissão do Esporte",
         "titulares": 57,
-        "apoio_gov": 0.7113,
-        "diferenca": -0.0035
+        "apoio_gov": 0.712,
+        "diferenca": -0.0031
       },
       {
         "sigla": "CMULHER",
         "nome": "Comissão de Defesa dos Direitos da Mulher",
         "titulares": 56,
-        "apoio_gov": 0.7168,
-        "diferenca": 0.002
-      },
-      {
-        "sigla": "CCOM",
-        "nome": "Comissão de Comunicação",
-        "titulares": 86,
-        "apoio_gov": 0.7177,
-        "diferenca": 0.0029
+        "apoio_gov": 0.7148,
+        "diferenca": -0.0003
       },
       {
         "sigla": "CPD",
         "nome": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
         "titulares": 52,
-        "apoio_gov": 0.7205,
-        "diferenca": 0.0056
+        "apoio_gov": 0.7174,
+        "diferenca": 0.0022
+      },
+      {
+        "sigla": "CCOM",
+        "nome": "Comissão de Comunicação",
+        "titulares": 86,
+        "apoio_gov": 0.7182,
+        "diferenca": 0.003
       },
       {
         "sigla": "CIDOSO",
         "nome": "Comissão de Defesa dos Direitos da Pessoa Idosa",
         "titulares": 50,
-        "apoio_gov": 0.7261,
-        "diferenca": 0.0112
+        "apoio_gov": 0.7229,
+        "diferenca": 0.0078
       },
       {
         "sigla": "CDE",
         "nome": "Comissão de Desenvolvimento Econômico",
         "titulares": 45,
-        "apoio_gov": 0.7268,
-        "diferenca": 0.0119
+        "apoio_gov": 0.7275,
+        "diferenca": 0.0123
       },
       {
         "sigla": "CFFC",
         "nome": "Comissão de Fiscalização Financeira e Controle",
         "titulares": 55,
-        "apoio_gov": 0.7332,
-        "diferenca": 0.0184
+        "apoio_gov": 0.7339,
+        "diferenca": 0.0187
       },
       {
         "sigla": "CVT",
         "nome": "Comissão de Viação e Transportes",
         "titulares": 64,
-        "apoio_gov": 0.74,
-        "diferenca": 0.0251
+        "apoio_gov": 0.7407,
+        "diferenca": 0.0255
       },
       {
         "sigla": "CASP",
         "nome": "Comissão de Administração e Serviço Público",
         "titulares": 53,
-        "apoio_gov": 0.7417,
-        "diferenca": 0.0268
+        "apoio_gov": 0.7418,
+        "diferenca": 0.0267
       },
       {
         "sigla": "CE",
         "nome": "Comissão de Educação",
         "titulares": 85,
-        "apoio_gov": 0.7456,
-        "diferenca": 0.0308
-      },
-      {
-        "sigla": "CME",
-        "nome": "Comissão de Minas e Energia",
-        "titulares": 91,
-        "apoio_gov": 0.7457,
-        "diferenca": 0.0309
+        "apoio_gov": 0.7464,
+        "diferenca": 0.0312
       },
       {
         "sigla": "CFT",
         "nome": "Comissão de Finanças e Tributação",
         "titulares": 71,
-        "apoio_gov": 0.746,
-        "diferenca": 0.0311
+        "apoio_gov": 0.7465,
+        "diferenca": 0.0313
       },
       {
-        "sigla": "CDU",
-        "nome": "Comissão de Desenvolvimento Urbano",
-        "titulares": 43,
-        "apoio_gov": 0.7464,
-        "diferenca": 0.0316
+        "sigla": "CME",
+        "nome": "Comissão de Minas e Energia",
+        "titulares": 91,
+        "apoio_gov": 0.7466,
+        "diferenca": 0.0314
       },
       {
         "sigla": "CTUR",
         "nome": "Comissão de Turismo",
         "titulares": 55,
-        "apoio_gov": 0.7491,
-        "diferenca": 0.0343
+        "apoio_gov": 0.7498,
+        "diferenca": 0.0346
+      },
+      {
+        "sigla": "CDU",
+        "nome": "Comissão de Desenvolvimento Urbano",
+        "titulares": 43,
+        "apoio_gov": 0.7501,
+        "diferenca": 0.0349
       },
       {
         "sigla": "CICS",
         "nome": "Comissão de Indústria, Comércio e Serviços",
         "titulares": 36,
-        "apoio_gov": 0.7621,
-        "diferenca": 0.0472
+        "apoio_gov": 0.763,
+        "diferenca": 0.0478
       },
       {
         "sigla": "CCTI",
         "nome": "Comissão de Ciência, Tecnologia e Inovação",
         "titulares": 48,
-        "apoio_gov": 0.7691,
-        "diferenca": 0.0543
+        "apoio_gov": 0.77,
+        "diferenca": 0.0549
       },
       {
         "sigla": "CCULT",
         "nome": "Comissão de Cultura",
         "titulares": 43,
-        "apoio_gov": 0.7839,
-        "diferenca": 0.069
+        "apoio_gov": 0.7844,
+        "diferenca": 0.0692
       },
       {
         "sigla": "CMADS",
         "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
         "titulares": 42,
-        "apoio_gov": 0.7847,
-        "diferenca": 0.0699
+        "apoio_gov": 0.7853,
+        "diferenca": 0.0701
       },
       {
         "sigla": "CINDRE",
         "nome": "Comissão de Integração Nacional e Desenvolvimento Regional",
         "titulares": 55,
-        "apoio_gov": 0.7912,
-        "diferenca": 0.0764
+        "apoio_gov": 0.7922,
+        "diferenca": 0.077
       },
       {
         "sigla": "CMO",
         "nome": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
         "titulares": 139,
-        "apoio_gov": 0.7926,
-        "diferenca": 0.0778
+        "apoio_gov": 0.7946,
+        "diferenca": 0.0794
       },
       {
         "sigla": "CTRAB",
         "nome": "Comissão de Trabalho",
         "titulares": 41,
-        "apoio_gov": 0.7962,
-        "diferenca": 0.0813
+        "apoio_gov": 0.7966,
+        "diferenca": 0.0814
       },
       {
         "sigla": "CDC",
         "nome": "Comissão de Defesa do Consumidor",
         "titulares": 26,
-        "apoio_gov": 0.7968,
-        "diferenca": 0.0819
+        "apoio_gov": 0.7975,
+        "diferenca": 0.0824
       },
       {
         "sigla": "CLP",
         "nome": "Comissão de Legislação Participativa",
         "titulares": 34,
-        "apoio_gov": 0.8212,
-        "diferenca": 0.1063
+        "apoio_gov": 0.8219,
+        "diferenca": 0.1067
       },
       {
         "sigla": "CPOVOS",
         "nome": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
         "titulares": 39,
-        "apoio_gov": 0.8246,
-        "diferenca": 0.1098
+        "apoio_gov": 0.8254,
+        "diferenca": 0.1103
       }
     ]
   }

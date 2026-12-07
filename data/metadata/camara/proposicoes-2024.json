@@ -3,12 +3,12 @@
   "dataset": "proposicoes",
   "ano": 2024,
   "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2024.csv",
-  "coletado_em": "2026-11-30T22:35:43+00:00",
-  "sha256": "b73ac0617550b030e52103efe608954a92d047cbada22a5f92d25139d105f50a",
-  "linhas": 61537,
-  "bytes_csv": 53085649,
-  "bytes_parquet": 4008738,
-  "segundos": 3.9,
+  "coletado_em": "2026-12-07T22:52:18+00:00",
+  "sha256": "5addbcc4244ba0a0c007cffc7b8dfc86238c117e8f0f4eb620b5d8eca41bbbb9",
+  "linhas": 61541,
+  "bytes_csv": 53097100,
+  "bytes_parquet": 4010807,
+  "segundos": 4.8,
   "versao_esquema": 1,
   "transformacao": "csv -> parquet, todas as colunas como texto, sem filtros"
 }

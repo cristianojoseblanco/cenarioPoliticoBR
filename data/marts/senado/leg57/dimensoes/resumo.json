@@ -12,19 +12,19 @@
       "posicao_eixo": 0.9938906818033334,
       "apoio_gov": 0.9871977485190389,
       "disciplina": 0.16466685052639454,
-      "participacao": 0.05554654323330542
+      "participacao": 0.054984100213352906
     },
     "d2": {
       "posicao_eixo": -0.027549406448348676,
       "apoio_gov": 0.04443671102205707,
       "disciplina": -0.2802424912479962,
-      "participacao": -0.039400791105274724
+      "participacao": -0.03987854994956621
     },
     "d3": {
       "posicao_eixo": -0.0011578804518846582,
       "apoio_gov": 0.025811770234771714,
       "disciplina": -0.16006572428960422,
-      "participacao": -0.04234484328037368
+      "participacao": -0.04381832701519192
     }
   },
   "temas_principais": {

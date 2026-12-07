@@ -1,5 +1,5 @@
 {
-  "executado_em": "2026-11-30T22:59:54+00:00",
+  "executado_em": "2026-12-07T23:18:40+00:00",
   "anos": [
     {
       "casa": "camara",
@@ -10,20 +10,20 @@
     {
       "casa": "camara",
       "ano": 2026,
-      "linhas": 129984,
-      "valor": 163815027.24
+      "linhas": 133077,
+      "valor": 169566430.70999998
     },
     {
       "casa": "senado",
       "ano": 2025,
-      "linhas": 23866,
-      "valor": 37279316.3
+      "linhas": 23877,
+      "valor": 37275746.88
     },
     {
       "casa": "senado",
       "ano": 2026,
-      "linhas": 17514,
-      "valor": 28872458.57
+      "linhas": 17913,
+      "valor": 29732244.049999997
     }
   ]
 }

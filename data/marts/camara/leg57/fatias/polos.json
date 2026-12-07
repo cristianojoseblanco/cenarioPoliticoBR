@@ -5,18 +5,18 @@
     "C1": "PL 100, UNIÃO 21",
     "C2": "UNIÃO 45, PP 42",
     "C3": "PT 75, PSB 14",
-    "C4": "PSD 43, MDB 36",
-    "C5": "REPUBLICANOS 45, PSD 5",
-    "C6": "PDT 18, PSD 2",
-    "C7": "PSOL 15, REDE 3"
+    "C4": "PSD 44, MDB 38",
+    "C5": "REPUBLICANOS 43, PSD 3",
+    "C6": "PSOL 15, REDE 3",
+    "C7": "PDT 16, PSB 1"
   },
-  "nucleo_a": 158,
-  "nucleo_b": 109,
+  "nucleo_a": 157,
+  "nucleo_b": 108,
   "tamanho_nucleos": {
-    "C1": 158,
-    "C2": 125,
-    "C3": 109,
-    "C4": 76,
+    "C1": 157,
+    "C2": 129,
+    "C3": 108,
+    "C4": 73,
     "C5": 0,
     "C6": 0,
     "C7": 0

@@ -1,203 +1,208 @@
 {
   "legislatura": "56",
   "wikipedia": {
-    "com_verbete": 117,
+    "com_verbete": 131,
     "deputados": 593,
     "serie": [
       {
         "mes": "2019-02",
-        "v": 122116
+        "v": 154781
       },
       {
         "mes": "2019-03",
-        "v": 118684
+        "v": 142807
       },
       {
         "mes": "2019-04",
-        "v": 108307
+        "v": 131458
       },
       {
         "mes": "2019-05",
-        "v": 113311
+        "v": 149628
       },
       {
         "mes": "2019-06",
-        "v": 113118
+        "v": 138978
       },
       {
         "mes": "2019-07",
-        "v": 192634
+        "v": 253531
       },
       {
         "mes": "2019-08",
-        "v": 105628
+        "v": 136398
       },
       {
         "mes": "2019-09",
-        "v": 102363
+        "v": 128688
       },
       {
         "mes": "2019-10",
-        "v": 112230
+        "v": 135633
       },
       {
         "mes": "2019-11",
-        "v": 104914
+        "v": 134112
       },
       {
         "mes": "2019-12",
-        "v": 87035
+        "v": 104949
       },
       {
         "mes": "2020-01",
-        "v": 66339
+        "v": 82615
       },
       {
         "mes": "2020-02",
-        "v": 75165
+        "v": 106934
       },
       {
         "mes": "2020-03",
-        "v": 123251
+        "v": 169368
       },
       {
         "mes": "2020-04",
-        "v": 253419
+        "v": 299823
       },
       {
         "mes": "2020-05",
-        "v": 401889
+        "v": 448018
       },
       {
         "mes": "2020-06",
-        "v": 217146
+        "v": 261975
       },
       {
         "mes": "2020-07",
-        "v": 141159
+        "v": 172703
       },
       {
         "mes": "2020-08",
-        "v": 121009
+        "v": 148360
       },
       {
         "mes": "2020-09",
-        "v": 150286
+        "v": 196007
       },
       {
         "mes": "2020-10",
-        "v": 187628
+        "v": 285288
       },
       {
         "mes": "2020-11",
-        "v": 216631
+        "v": 646832
       },
       {
         "mes": "2020-12",
-        "v": 174948
+        "v": 216778
       },
       {
         "mes": "2021-01",
-        "v": 251478
+        "v": 274102
       },
       {
         "mes": "2021-02",
-        "v": 262542
+        "v": 284590
       },
       {
         "mes": "2021-03",
-        "v": 218659
+        "v": 251742
       },
       {
         "mes": "2021-04",
-        "v": 111583
+        "v": 137250
       },
       {
         "mes": "2021-05",
-        "v": 210342
+        "v": 247172
       },
       {
         "mes": "2021-06",
-        "v": 126098
+        "v": 150972
       },
       {
         "mes": "2021-07",
-        "v": 112887
+        "v": 141939
       },
       {
         "mes": "2021-08",
-        "v": 94910
+        "v": 116653
       },
       {
         "mes": "2021-09",
-        "v": 96290
+        "v": 117810
       },
       {
         "mes": "2021-10",
-        "v": 77879
+        "v": 97532
       },
       {
         "mes": "2021-11",
-        "v": 80132
+        "v": 97133
       },
       {
         "mes": "2021-12",
-        "v": 73798
+        "v": 91577
       },
       {
         "mes": "2022-01",
-        "v": 78254
+        "v": 94774
       },
       {
         "mes": "2022-02",
-        "v": 68632
+        "v": 86891
       },
       {
         "mes": "2022-03",
-        "v": 102017
+        "v": 129101
       },
       {
         "mes": "2022-04",
-        "v": 104559
+        "v": 130230
       },
       {
         "mes": "2022-05",
-        "v": 96109
+        "v": 123906
       },
       {
         "mes": "2022-06",
-        "v": 90479
+        "v": 119535
       },
       {
         "mes": "2022-07",
-        "v": 113192
+        "v": 136475
       },
       {
         "mes": "2022-08",
-        "v": 181262
+        "v": 215805
       },
       {
         "mes": "2022-09",
-        "v": 251495
+        "v": 315429
       },
       {
         "mes": "2022-10",
-        "v": 536088
+        "v": 663554
       },
       {
         "mes": "2022-11",
-        "v": 226131
+        "v": 328002
       },
       {
         "mes": "2022-12",
-        "v": 118422
+        "v": 153866
       },
       {
         "mes": "2023-01",
-        "v": 176942
+        "v": 225523
       }
     ],
     "picos": [
+      {
+        "deputado_id": "220639",
+        "mes": "2020-11",
+        "v": 394988
+      },
       {
         "deputado_id": "220611",
         "mes": "2020-05",
@@ -219,6 +224,11 @@
         "v": 93159
       },
       {
+        "deputado_id": "107283",
+        "mes": "2022-11",
+        "v": 61555
+      },
+      {
         "deputado_id": "204515",
         "mes": "2022-08",
         "v": 47537
@@ -237,16 +247,6 @@
         "deputado_id": "220705",
         "mes": "2019-06",
         "v": 34989
-      },
-      {
-        "deputado_id": "74646",
-        "mes": "2022-10",
-        "v": 27580
-      },
-      {
-        "deputado_id": "220557",
-        "mes": "2020-10",
-        "v": 26871
       }
     ]
   },
@@ -293,44 +293,44 @@
     {
       "atencao": "visitas_mes",
       "comportamento": "apoio_gov",
-      "spearman": -0.094,
-      "p": 0.315786,
-      "n": 117,
-      "spearman_dentro": -0.299,
-      "p_dentro": 0.001055,
+      "spearman": -0.117,
+      "p": 0.182501,
+      "n": 131,
+      "spearman_dentro": -0.277,
+      "p_dentro": 0.001386,
       "relevante": false,
       "relevante_dentro": true
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "disciplina",
-      "spearman": -0.009,
-      "p": 0.923985,
-      "n": 117,
-      "spearman_dentro": -0.086,
-      "p_dentro": 0.356971,
+      "spearman": 0.011,
+      "p": 0.897536,
+      "n": 131,
+      "spearman_dentro": -0.051,
+      "p_dentro": 0.562373,
       "relevante": false,
       "relevante_dentro": false
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "extremidade",
-      "spearman": 0.15,
-      "p": 0.108596,
-      "n": 115,
-      "spearman_dentro": 0.051,
-      "p_dentro": 0.585049,
+      "spearman": 0.188,
+      "p": 0.033917,
+      "n": 128,
+      "spearman_dentro": 0.055,
+      "p_dentro": 0.540972,
       "relevante": false,
       "relevante_dentro": false
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "pago",
-      "spearman": -0.109,
-      "p": 0.244803,
-      "n": 116,
-      "spearman_dentro": -0.018,
-      "p_dentro": 0.844146,
+      "spearman": -0.165,
+      "p": 0.060504,
+      "n": 130,
+      "spearman_dentro": -0.097,
+      "p_dentro": 0.273255,
       "relevante": false,
       "relevante_dentro": false
     },
@@ -370,11 +370,11 @@
     {
       "atencao": "discursos",
       "comportamento": "pago",
-      "spearman": -0.055,
-      "p": 0.197352,
+      "spearman": -0.058,
+      "p": 0.178874,
       "n": 546,
-      "spearman_dentro": 0.052,
-      "p_dentro": 0.222523,
+      "spearman_dentro": 0.051,
+      "p_dentro": 0.233346,
       "relevante": false,
       "relevante_dentro": false
     },
@@ -414,34 +414,34 @@
     {
       "atencao": "palavras",
       "comportamento": "pago",
-      "spearman": -0.051,
-      "p": 0.231845,
+      "spearman": -0.054,
+      "p": 0.211546,
       "n": 546,
-      "spearman_dentro": 0.043,
-      "p_dentro": 0.315872,
+      "spearman_dentro": 0.042,
+      "p_dentro": 0.331322,
       "relevante": false,
       "relevante_dentro": false
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "discursos",
-      "spearman": 0.23,
-      "p": 0.012535,
-      "n": 117,
-      "spearman_dentro": 0.141,
-      "p_dentro": 0.129853,
-      "relevante": false,
+      "spearman": 0.256,
+      "p": 0.003203,
+      "n": 131,
+      "spearman_dentro": 0.115,
+      "p_dentro": 0.189404,
+      "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "palavras",
-      "spearman": 0.227,
-      "p": 0.013876,
-      "n": 117,
-      "spearman_dentro": 0.153,
-      "p_dentro": 0.100579,
-      "relevante": false,
+      "spearman": 0.252,
+      "p": 0.003632,
+      "n": 131,
+      "spearman_dentro": 0.087,
+      "p_dentro": 0.321153,
+      "relevante": true,
       "relevante_dentro": false
     }
   ]

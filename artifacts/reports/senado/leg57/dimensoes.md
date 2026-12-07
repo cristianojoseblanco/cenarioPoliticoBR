@@ -4,7 +4,7 @@
 
 | Dimensão | Variância explicada | Corr. com eixo entre polos | Corr. com apoio ao governo | Corr. com participação |
 | --- | --- | --- | --- | --- |
-| 1 | 52,8% | 0,99 | 0,99 | 0,06 |
+| 1 | 52,8% | 0,99 | 0,99 | 0,05 |
 | 2 | 10,5% | -0,03 | 0,04 | -0,04 |
 | 3 | 4,9% | -0,00 | 0,03 | -0,04 |
 

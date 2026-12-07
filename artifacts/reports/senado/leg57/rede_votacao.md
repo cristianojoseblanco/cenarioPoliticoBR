@@ -4,10 +4,10 @@ Parâmetros em `config/sources.yaml` → `redes`. Data dos dados: ver `data/meta
 
 ## Dados
 
-- Votações nominais no Plenário: 189
+- Votações nominais no Plenário: 191
   - sem voto com valor (secretas): 0
-  - minoria abaixo de 2,5%: 73
-  - incluídas: 116 de 189 (61,4%)
+  - minoria abaixo de 2,5%: 75
+  - incluídas: 116 de 191 (60,7%)
 - Senadores na matriz: 104; no grafo: 80 de 104 (76,9%)
 - Arestas (kNN = 8): 472
 
@@ -65,7 +65,7 @@ ARI = 1 significa partição idêntica à principal; perto de 0, sem relação.
 | --- | --- | --- | --- | --- | --- |
 | codificacao=B | 116 | 80 | 4 | 0,542 | 1,000 |
 | codificacao=C | 116 | 80 | 4 | 0,532 | 1,000 |
-| minoria=0.0 | 189 | 82 | 3 | 0,536 | 0,493 |
+| minoria=0.0 | 191 | 83 | 3 | 0,533 | 0,493 |
 | minoria=0.1 | 94 | 80 | 3 | 0,543 | 0,653 |
 | knn=10 | 116 | 80 | 4 | 0,528 | 0,840 |
 | knn=25 | 116 | 80 | 3 | 0,430 | 0,485 |

@@ -3,12 +3,12 @@
   "dataset": "votacoes",
   "ano": 2025,
   "url": "https://dadosabertos.camara.leg.br/arquivos/votacoes/csv/votacoes-2025.csv",
-  "coletado_em": "2026-11-30T22:34:34+00:00",
-  "sha256": "127b8f0374c2d2c4a5544421a05fa7e2edbc47fee2235f7d90ba3106a8daea22",
+  "coletado_em": "2026-12-07T22:51:50+00:00",
+  "sha256": "a01e42e46c231dcb56fe149665ac923c45c1be9117e0fca46ac57c228ade09dd",
   "linhas": 13827,
   "bytes_csv": 8764929,
-  "bytes_parquet": 879607,
-  "segundos": 23.7,
+  "bytes_parquet": 879644,
+  "segundos": 2.3,
   "versao_esquema": 1,
   "transformacao": "csv -> parquet, todas as colunas como texto, sem filtros"
 }

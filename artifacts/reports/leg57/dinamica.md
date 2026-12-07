@@ -2,10 +2,10 @@
 
 Polo A = C1; polo B = C3; polo mais governista = C3. Fora dos polos = demais comunidades.
 
-- Votações polarizadas (maiorias dos polos em lados opostos): 789 de 1.138 (69,3%)
-- Votações apertadas (margem abaixo de 10%): 30 de 1.138 (2,6%)
-- Folga do governo nas vitórias (mediana): 103 votos precisariam mudar de lado, ou 51,4% dos votos de fora dos polos que estavam com o governo
-- Parcela média dos votos do lado do governo vinda de fora dos polos: 60,8%
+- Votações polarizadas (maiorias dos polos em lados opostos): 794 de 1.147 (69,2%)
+- Votações apertadas (margem abaixo de 10%): 30 de 1.147 (2,6%)
+- Folga do governo nas vitórias (mediana): 103 votos precisariam mudar de lado, ou 51,5% dos votos de fora dos polos que estavam com o governo
+- Parcela média dos votos do lado do governo vinda de fora dos polos: 60,6%
 
 ## Por semestre
 
@@ -18,4 +18,4 @@ Polo A = C1; polo B = C3; polo mais governista = C3. Fora dos polos = demais com
 | 2025-1 | 154 | 132 de 154 (85,7%) | 2 de 154 (1,3%) | 99 de 107 (92,5%) | 79 |
 | 2025-2 | 274 | 204 de 274 (74,5%) | 6 de 274 (2,2%) | 156 de 212 (73,6%) | 98 |
 | 2026-1 | 109 | 75 de 109 (68,8%) | 3 de 109 (2,8%) | 71 de 81 (87,7%) | 98 |
-| 2026-2 | 28 | 21 de 28 (75,0%) | 0 de 28 (0,0%) | 22 de 26 (84,6%) | 95 |
+| 2026-2 | 37 | 26 de 37 (70,3%) | 0 de 37 (0,0%) | 29 de 33 (87,9%) | 93 |

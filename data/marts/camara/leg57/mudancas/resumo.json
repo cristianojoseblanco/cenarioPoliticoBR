@@ -5,16 +5,16 @@
     "C1": "PL 100, UNIÃO 21",
     "C2": "UNIÃO 45, PP 42",
     "C3": "PT 75, PSB 14",
-    "C4": "PSD 43, MDB 36",
-    "C5": "REPUBLICANOS 45, PSD 5",
-    "C6": "PDT 18, PSD 2",
-    "C7": "PSOL 15, REDE 3"
+    "C4": "PSD 44, MDB 38",
+    "C5": "REPUBLICANOS 43, PSD 3",
+    "C6": "PSOL 15, REDE 3",
+    "C7": "PDT 16, PSB 1"
   },
-  "meses": 40,
+  "meses": 41,
   "pontos": 1,
-  "robustos": 1,
+  "robustos": 0,
   "penalidade_fator": 1.0,
   "min_meses": 3,
-  "ari_mediana": 0.7514008239747972,
-  "trocaram_mediana": 0.1310483870967742
+  "ari_mediana": 0.751236035834911,
+  "trocaram_mediana": 0.13238289205702647
 }

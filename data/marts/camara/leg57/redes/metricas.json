@@ -17,69 +17,69 @@
     }
   },
   "votacoes": {
-    "votacoes_total": 1140,
+    "votacoes_total": 1149,
     "sem_voto_com_valor": 2,
-    "abaixo_minoria": 87,
-    "incluidas": 1051
+    "abaixo_minoria": 89,
+    "incluidas": 1058
   },
   "deputados_na_matriz": 644,
-  "deputados_no_grafo": 619,
-  "arestas": 7555,
+  "deputados_no_grafo": 620,
+  "arestas": 7569,
   "comunidades": {
     "C1": 165,
-    "C2": 148,
-    "C3": 115,
-    "C4": 84,
-    "C5": 61,
-    "C6": 27,
-    "C7": 19
+    "C2": 152,
+    "C3": 118,
+    "C4": 94,
+    "C5": 55,
+    "C6": 19,
+    "C7": 17
   },
-  "modularidade": 0.6004530949484619,
-  "estabilidade_sementes_ari": 0.8951852854489746,
-  "ari_com_partido": 0.39725841173165494,
-  "nmi_com_partido": 0.523372658197138,
+  "modularidade": 0.600766239487332,
+  "estabilidade_sementes_ari": 0.9433121818510726,
+  "ari_com_partido": 0.38473586362976514,
+  "nmi_com_partido": 0.5161845118746267,
   "sensibilidade": {
     "codificacao=B": {
-      "ari_vs_principal": 0.9449821127669044,
+      "ari_vs_principal": 0.943411963548937,
       "comunidades": 7,
-      "modularidade": 0.6009551093483825,
-      "deputados": 618,
-      "votacoes": 1042
+      "modularidade": 0.6015840940373588,
+      "deputados": 619,
+      "votacoes": 1049
     },
     "codificacao=C": {
-      "ari_vs_principal": 0.9164920333113432,
+      "ari_vs_principal": 0.9574234021857382,
       "comunidades": 7,
-      "modularidade": 0.6003965323344611,
+      "modularidade": 0.6014470270994527,
       "deputados": 620,
-      "votacoes": 1051
+      "votacoes": 1058
     },
     "minoria=0.0": {
-      "ari_vs_principal": 0.8623413704774929,
+      "ari_vs_principal": 0.8671847746383065,
       "comunidades": 6,
-      "modularidade": 0.5920030773426609,
+      "modularidade": 0.5889400088388694,
       "deputados": 624,
-      "votacoes": 1138
+      "votacoes": 1147
     },
     "minoria=0.1": {
-      "ari_vs_principal": 0.9345225345873003,
+      "ari_vs_principal": 0.9190730872358379,
       "comunidades": 7,
-      "modularidade": 0.621049555306317,
+      "modularidade": 0.6227110402026748,
       "deputados": 606,
-      "votacoes": 905
+      "votacoes": 910
     },
     "knn=10": {
-      "ari_vs_principal": 0.9126109715979467,
+      "ari_vs_principal": 0.8692456264907323,
       "comunidades": 7,
-      "modularidade": 0.6131458337202486,
-      "deputados": 619,
-      "votacoes": 1051
+      "modularidade": 0.6128655081104929,
+      "deputados": 620,
+      "votacoes": 1058
     },
     "knn=25": {
-      "ari_vs_principal": 0.747236903560434,
+      "ari_vs_principal": 0.7875752823092029,
       "comunidades": 4,
-      "modularidade": 0.5824797545056167,
-      "deputados": 619,
-      "votacoes": 1051
+      "modularidade": 0.5829509613552302,
+      "deputados": 620,
+      "votacoes": 1058
     }
   }
 }

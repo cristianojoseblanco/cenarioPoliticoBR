@@ -1,7 +1,7 @@
 {
   "legislatura": "57",
   "agendas": {
-    "encontros": 35729,
+    "encontros": 36215,
     "deputados": 690,
     "por_ano": [
       {
@@ -10,32 +10,32 @@
       },
       {
         "ano": 2024,
-        "n": 9430
+        "n": 9431
       },
       {
         "ano": 2025,
-        "n": 10159
+        "n": 10161
       },
       {
         "ano": 2026,
-        "n": 4627
+        "n": 5110
       }
     ],
     "orgaos": [
       {
         "orgao": "Ministério do Turismo",
-        "encontros": 3332,
+        "encontros": 3369,
         "deputados": 358
       },
       {
         "orgao": "Ministério da Saúde",
-        "encontros": 3049,
-        "deputados": 353
+        "encontros": 3102,
+        "deputados": 356
       },
       {
         "orgao": "Secretaria de Relações Institucionais da Presidência da República",
-        "encontros": 2780,
-        "deputados": 344
+        "encontros": 2803,
+        "deputados": 345
       },
       {
         "orgao": "Ministério dos Transportes",
@@ -44,291 +44,295 @@
       },
       {
         "orgao": "Ministério da Fazenda",
-        "encontros": 1755,
+        "encontros": 1761,
         "deputados": 235
       },
       {
         "orgao": "Ministério da Educação",
-        "encontros": 1358,
-        "deputados": 238
+        "encontros": 1381,
+        "deputados": 239
       },
       {
         "orgao": "Ministério do Esporte",
-        "encontros": 1207,
-        "deputados": 365
+        "encontros": 1216,
+        "deputados": 366
       },
       {
         "orgao": "Ministério das Cidades",
-        "encontros": 990,
-        "deputados": 246
-      },
-      {
-        "orgao": "Agência Nacional de Transportes Terrestres",
-        "encontros": 924,
-        "deputados": 193
+        "encontros": 1000,
+        "deputados": 247
       },
       {
         "orgao": "Ministério da Agricultura e Pecuária",
-        "encontros": 894,
+        "encontros": 943,
         "deputados": 205
       },
       {
+        "orgao": "Agência Nacional de Transportes Terrestres",
+        "encontros": 931,
+        "deputados": 195
+      },
+      {
         "orgao": "Departamento Nacional de Infraestrutura de Transportes",
-        "encontros": 860,
+        "encontros": 869,
         "deputados": 287
       },
       {
         "orgao": "Ministério da Gestão e da Inovação em Serviços Públicos",
-        "encontros": 843,
+        "encontros": 846,
         "deputados": 154
       }
     ],
     "por_partido": [
       {
         "partido": "PT",
-        "media": 139.28
+        "media": 141.56
       },
       {
         "partido": "PCdoB",
-        "media": 85.2
+        "media": 88.5
       },
       {
         "partido": "PSB",
-        "media": 84.12
+        "media": 85.29
       },
       {
         "partido": "PDT",
-        "media": 69.95
+        "media": 70.48
       },
       {
         "partido": "PSDB",
-        "media": 67.62
+        "media": 68.38
       },
       {
         "partido": "PSOL",
-        "media": 56.47
+        "media": 58.8
       },
       {
         "partido": "MDB",
-        "media": 55.4
+        "media": 56.04
       },
       {
         "partido": "PSD",
-        "media": 53.86
+        "media": 54.72
       },
       {
         "partido": "UNIÃO",
-        "media": 49.38
+        "media": 49.92
       },
       {
         "partido": "PP",
-        "media": 42.91
+        "media": 43.14
       },
       {
         "partido": "REPUBLICANOS",
-        "media": 40.73
+        "media": 41.03
       },
       {
         "partido": "AVANTE",
-        "media": 35.62
+        "media": 36.38
       },
       {
         "partido": "PODE",
-        "media": 31.57
+        "media": 31.78
       },
       {
         "partido": "PL",
-        "media": 19.92
+        "media": 19.91
       }
     ]
   },
   "wikipedia": {
-    "com_verbete": 229,
-    "deputados": 629,
+    "com_verbete": 255,
+    "deputados": 630,
     "serie": [
       {
         "mes": "2023-02",
-        "v": 141757
+        "v": 182088
       },
       {
         "mes": "2023-03",
-        "v": 132725
+        "v": 162734
       },
       {
         "mes": "2023-04",
-        "v": 118183
+        "v": 143119
       },
       {
         "mes": "2023-05",
-        "v": 218130
+        "v": 245626
       },
       {
         "mes": "2023-06",
-        "v": 152681
+        "v": 181414
       },
       {
         "mes": "2023-07",
-        "v": 140706
+        "v": 161315
       },
       {
         "mes": "2023-08",
-        "v": 138728
+        "v": 160188
       },
       {
         "mes": "2023-09",
-        "v": 143363
+        "v": 166852
       },
       {
         "mes": "2023-10",
-        "v": 119678
+        "v": 157554
       },
       {
         "mes": "2023-11",
-        "v": 106358
+        "v": 123919
       },
       {
         "mes": "2023-12",
-        "v": 105676
+        "v": 127574
       },
       {
         "mes": "2024-01",
-        "v": 109635
+        "v": 132461
       },
       {
         "mes": "2024-02",
-        "v": 106555
+        "v": 131325
       },
       {
         "mes": "2024-03",
-        "v": 204270
+        "v": 232308
       },
       {
         "mes": "2024-04",
-        "v": 147846
+        "v": 180340
       },
       {
         "mes": "2024-05",
-        "v": 194609
+        "v": 220843
       },
       {
         "mes": "2024-06",
-        "v": 178727
+        "v": 209879
       },
       {
         "mes": "2024-07",
-        "v": 118652
+        "v": 147386
       },
       {
         "mes": "2024-08",
-        "v": 157282
+        "v": 285886
       },
       {
         "mes": "2024-09",
-        "v": 236369
+        "v": 366815
       },
       {
         "mes": "2024-10",
-        "v": 307324
+        "v": 484911
       },
       {
         "mes": "2024-11",
-        "v": 254117
+        "v": 283938
       },
       {
         "mes": "2024-12",
-        "v": 135291
+        "v": 154757
       },
       {
         "mes": "2025-01",
-        "v": 204748
+        "v": 228593
       },
       {
         "mes": "2025-02",
-        "v": 198777
+        "v": 224595
       },
       {
         "mes": "2025-03",
-        "v": 210646
+        "v": 271333
       },
       {
         "mes": "2025-04",
-        "v": 194401
+        "v": 264520
       },
       {
         "mes": "2025-05",
-        "v": 147700
+        "v": 174496
       },
       {
         "mes": "2025-06",
-        "v": 238091
+        "v": 257924
       },
       {
         "mes": "2025-07",
-        "v": 261029
+        "v": 294455
       },
       {
         "mes": "2025-08",
-        "v": 274699
+        "v": 310846
       },
       {
         "mes": "2025-09",
-        "v": 245295
+        "v": 284972
       },
       {
         "mes": "2025-10",
-        "v": 188651
+        "v": 241027
       },
       {
         "mes": "2025-11",
-        "v": 172356
+        "v": 211045
       },
       {
         "mes": "2025-12",
-        "v": 226877
+        "v": 313008
       },
       {
         "mes": "2026-01",
-        "v": 170318
+        "v": 206315
       },
       {
         "mes": "2026-02",
-        "v": 151011
+        "v": 190585
       },
       {
         "mes": "2026-03",
-        "v": 332519
+        "v": 378478
       },
       {
         "mes": "2026-04",
-        "v": 189079
+        "v": 225572
       },
       {
         "mes": "2026-05",
-        "v": 189411
+        "v": 229344
       },
       {
         "mes": "2026-06",
-        "v": 136765
+        "v": 161110
       },
       {
         "mes": "2026-07",
-        "v": 132942
+        "v": 155715
       },
       {
         "mes": "2026-08",
-        "v": 356944
+        "v": 407739
       },
       {
         "mes": "2026-09",
-        "v": 481194
+        "v": 600501
       },
       {
         "mes": "2026-10",
-        "v": 847832
+        "v": 1116346
       },
       {
         "mes": "2026-11",
-        "v": 10094
+        "v": 58444
+      },
+      {
+        "mes": "2026-12",
+        "v": 2568
       }
     ],
     "picos": [
@@ -343,6 +347,11 @@
         "v": 140402
       },
       {
+        "deputado_id": "220639",
+        "mes": "2024-10",
+        "v": 136119
+      },
+      {
         "deputado_id": "220576",
         "mes": "2026-08",
         "v": 106422
@@ -351,6 +360,11 @@
         "deputado_id": "204507",
         "mes": "2025-06",
         "v": 99668
+      },
+      {
+        "deputado_id": "204531",
+        "mes": "2026-10",
+        "v": 84751
       },
       {
         "deputado_id": "220705",
@@ -371,50 +385,40 @@
         "deputado_id": "220657",
         "mes": "2024-10",
         "v": 42896
-      },
-      {
-        "deputado_id": "204503",
-        "mes": "2025-02",
-        "v": 26633
-      },
-      {
-        "deputado_id": "204369",
-        "mes": "2026-10",
-        "v": 25385
       }
     ]
   },
   "discursos": {
-    "discursos": 53398,
-    "palavras": 18593480,
+    "discursos": 53561,
+    "palavras": 18659717,
     "por_tipo": [
       {
         "tipo": "PELA ORDEM",
-        "n": 24649
+        "n": 24753
       },
       {
         "tipo": "BREVES COMUNICAÇÕES",
-        "n": 14853
+        "n": 14882
       },
       {
         "tipo": "DISCUSSÃO",
-        "n": 3315
+        "n": 3322
       },
       {
         "tipo": "DISCURSO ENCAMINHADO",
-        "n": 2870
+        "n": 2876
       },
       {
         "tipo": "COMO LÍDER",
-        "n": 2294
+        "n": 2295
       },
       {
         "tipo": "ENCAMINHAMENTO DE VOTAÇÃO",
-        "n": 2028
+        "n": 2034
       },
       {
         "tipo": "PARECER",
-        "n": 1045
+        "n": 1053
       },
       {
         "tipo": "QUESTÃO DE ORDEM",
@@ -427,99 +431,99 @@
     {
       "atencao": "encontros",
       "comportamento": "apoio_gov",
-      "spearman": 0.482,
+      "spearman": 0.487,
       "p": 0.0,
-      "n": 629,
-      "spearman_dentro": 0.141,
-      "p_dentro": 0.000374,
+      "n": 630,
+      "spearman_dentro": 0.143,
+      "p_dentro": 0.000317,
       "relevante": true,
       "relevante_dentro": true
     },
     {
       "atencao": "encontros",
       "comportamento": "disciplina",
-      "spearman": 0.241,
+      "spearman": 0.246,
       "p": 0.0,
-      "n": 616,
-      "spearman_dentro": 0.033,
-      "p_dentro": 0.417193,
+      "n": 617,
+      "spearman_dentro": 0.036,
+      "p_dentro": 0.378259,
       "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "encontros",
       "comportamento": "extremidade",
-      "spearman": -0.139,
-      "p": 0.001483,
+      "spearman": -0.138,
+      "p": 0.001621,
       "n": 522,
       "spearman_dentro": -0.04,
-      "p_dentro": 0.362337,
+      "p_dentro": 0.365448,
       "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "encontros",
       "comportamento": "pago",
-      "spearman": 0.295,
+      "spearman": 0.275,
       "p": 0.0,
       "n": 543,
-      "spearman_dentro": 0.223,
-      "p_dentro": 0.0,
+      "spearman_dentro": 0.201,
+      "p_dentro": 2e-06,
       "relevante": true,
       "relevante_dentro": true
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "apoio_gov",
-      "spearman": -0.152,
-      "p": 0.0215,
-      "n": 229,
-      "spearman_dentro": -0.064,
-      "p_dentro": 0.336877,
-      "relevante": false,
+      "spearman": -0.173,
+      "p": 0.005544,
+      "n": 255,
+      "spearman_dentro": -0.099,
+      "p_dentro": 0.114953,
+      "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "disciplina",
-      "spearman": -0.081,
-      "p": 0.225683,
-      "n": 227,
-      "spearman_dentro": -0.019,
-      "p_dentro": 0.774642,
+      "spearman": -0.048,
+      "p": 0.442466,
+      "n": 253,
+      "spearman_dentro": -0.017,
+      "p_dentro": 0.791598,
       "relevante": false,
       "relevante_dentro": false
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "extremidade",
-      "spearman": 0.213,
-      "p": 0.002753,
-      "n": 195,
-      "spearman_dentro": 0.07,
-      "p_dentro": 0.329479,
+      "spearman": 0.263,
+      "p": 9.3e-05,
+      "n": 216,
+      "spearman_dentro": 0.067,
+      "p_dentro": 0.325858,
       "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "pago",
-      "spearman": -0.147,
-      "p": 0.032588,
-      "n": 211,
-      "spearman_dentro": -0.082,
-      "p_dentro": 0.234002,
-      "relevante": false,
+      "spearman": -0.212,
+      "p": 0.001132,
+      "n": 232,
+      "spearman_dentro": -0.127,
+      "p_dentro": 0.052821,
+      "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "discursos",
       "comportamento": "apoio_gov",
-      "spearman": 0.015,
-      "p": 0.703292,
-      "n": 629,
-      "spearman_dentro": -0.184,
-      "p_dentro": 3e-06,
+      "spearman": 0.017,
+      "p": 0.670666,
+      "n": 630,
+      "spearman_dentro": -0.187,
+      "p_dentro": 2e-06,
       "relevante": false,
       "relevante_dentro": true
     },
@@ -527,20 +531,20 @@
       "atencao": "discursos",
       "comportamento": "disciplina",
       "spearman": 0.072,
-      "p": 0.074809,
-      "n": 616,
-      "spearman_dentro": -0.084,
-      "p_dentro": 0.037174,
+      "p": 0.074406,
+      "n": 617,
+      "spearman_dentro": -0.087,
+      "p_dentro": 0.030587,
       "relevante": false,
       "relevante_dentro": false
     },
     {
       "atencao": "discursos",
       "comportamento": "extremidade",
-      "spearman": 0.409,
+      "spearman": 0.41,
       "p": 0.0,
       "n": 522,
-      "spearman_dentro": 0.25,
+      "spearman_dentro": 0.251,
       "p_dentro": 0.0,
       "relevante": true,
       "relevante_dentro": true
@@ -548,33 +552,33 @@
     {
       "atencao": "discursos",
       "comportamento": "pago",
-      "spearman": -0.101,
-      "p": 0.01834,
+      "spearman": -0.142,
+      "p": 0.000908,
       "n": 543,
-      "spearman_dentro": -0.027,
-      "p_dentro": 0.526886,
-      "relevante": false,
+      "spearman_dentro": -0.052,
+      "p_dentro": 0.230289,
+      "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "palavras",
       "comportamento": "apoio_gov",
-      "spearman": 0.028,
-      "p": 0.486968,
-      "n": 629,
-      "spearman_dentro": -0.176,
-      "p_dentro": 9e-06,
+      "spearman": 0.03,
+      "p": 0.445693,
+      "n": 630,
+      "spearman_dentro": -0.178,
+      "p_dentro": 7e-06,
       "relevante": false,
       "relevante_dentro": true
     },
     {
       "atencao": "palavras",
       "comportamento": "disciplina",
-      "spearman": 0.069,
-      "p": 0.086607,
-      "n": 616,
-      "spearman_dentro": -0.088,
-      "p_dentro": 0.028122,
+      "spearman": 0.07,
+      "p": 0.081517,
+      "n": 617,
+      "spearman_dentro": -0.09,
+      "p_dentro": 0.024615,
       "relevante": false,
       "relevante_dentro": false
     },
@@ -584,7 +588,7 @@
       "spearman": 0.381,
       "p": 0.0,
       "n": 522,
-      "spearman_dentro": 0.224,
+      "spearman_dentro": 0.225,
       "p_dentro": 0.0,
       "relevante": true,
       "relevante_dentro": true
@@ -592,32 +596,32 @@
     {
       "atencao": "palavras",
       "comportamento": "pago",
-      "spearman": -0.099,
-      "p": 0.020699,
+      "spearman": -0.14,
+      "p": 0.001104,
       "n": 543,
-      "spearman_dentro": -0.033,
-      "p_dentro": 0.437303,
-      "relevante": false,
+      "spearman_dentro": -0.061,
+      "p_dentro": 0.153049,
+      "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "encontros",
       "comportamento": "visitas_mes",
-      "spearman": 0.003,
-      "p": 0.968643,
-      "n": 229,
-      "spearman_dentro": -0.03,
-      "p_dentro": 0.650062,
+      "spearman": -0.013,
+      "p": 0.840899,
+      "n": 255,
+      "spearman_dentro": -0.049,
+      "p_dentro": 0.437915,
       "relevante": false,
       "relevante_dentro": false
     },
     {
       "atencao": "encontros",
       "comportamento": "discursos",
-      "spearman": 0.327,
+      "spearman": 0.328,
       "p": 0.0,
-      "n": 629,
-      "spearman_dentro": 0.285,
+      "n": 630,
+      "spearman_dentro": 0.286,
       "p_dentro": 0.0,
       "relevante": true,
       "relevante_dentro": true
@@ -625,10 +629,10 @@
     {
       "atencao": "encontros",
       "comportamento": "palavras",
-      "spearman": 0.338,
+      "spearman": 0.34,
       "p": 0.0,
-      "n": 629,
-      "spearman_dentro": 0.297,
+      "n": 630,
+      "spearman_dentro": 0.299,
       "p_dentro": 0.0,
       "relevante": true,
       "relevante_dentro": true
@@ -636,22 +640,22 @@
     {
       "atencao": "visitas_mes",
       "comportamento": "discursos",
-      "spearman": 0.145,
-      "p": 0.028066,
-      "n": 229,
-      "spearman_dentro": 0.074,
-      "p_dentro": 0.264534,
-      "relevante": false,
+      "spearman": 0.173,
+      "p": 0.005643,
+      "n": 255,
+      "spearman_dentro": 0.063,
+      "p_dentro": 0.31307,
+      "relevante": true,
       "relevante_dentro": false
     },
     {
       "atencao": "visitas_mes",
       "comportamento": "palavras",
-      "spearman": 0.183,
-      "p": 0.005363,
-      "n": 229,
-      "spearman_dentro": 0.093,
-      "p_dentro": 0.159368,
+      "spearman": 0.212,
+      "p": 0.000658,
+      "n": 255,
+      "spearman_dentro": 0.079,
+      "p_dentro": 0.208058,
       "relevante": true,
       "relevante_dentro": false
     }

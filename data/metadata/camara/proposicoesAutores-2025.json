@@ -3,12 +3,12 @@
   "dataset": "proposicoesAutores",
   "ano": 2025,
   "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoesAutores/csv/proposicoesAutores-2025.csv",
-  "coletado_em": "2026-11-30T22:35:58+00:00",
-  "sha256": "f67172a453772a49861792e4c26d8c3809b3dbf60affab62c3ca83d3cc26a7b6",
-  "linhas": 154581,
-  "bytes_csv": 38939708,
-  "bytes_parquet": 1023513,
-  "segundos": 3.3,
+  "coletado_em": "2026-12-07T22:52:39+00:00",
+  "sha256": "f55bb2733549bf380ba3b9cdf99110a2fb8b41dd7a88b83bd9eacd14a69c6552",
+  "linhas": 154583,
+  "bytes_csv": 38940156,
+  "bytes_parquet": 1022205,
+  "segundos": 7.1,
   "versao_esquema": 1,
   "transformacao": "csv -> parquet, todas as colunas como texto, sem filtros"
 }

@@ -2,32 +2,32 @@
   "casa": "senado",
   "legislatura": "57",
   "parlamentares": 103,
-  "total_real": 135703724.80226535,
-  "mediana_por_mes_real": 39023.708306828616,
+  "total_real": 136559832.16243637,
+  "mediana_por_mes_real": 38857.11466547841,
   "categorias": [
     {
       "categoria": "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes",
-      "valor_real": 32422348.985590246
+      "valor_real": 32731224.198985305
     },
     {
       "categoria": "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar",
-      "valor_real": 28747840.84597638
+      "valor_real": 28960020.619756717
     },
     {
       "categoria": "Passagens aéreas, aquáticas e terrestres nacionais",
-      "valor_real": 25221458.341402028
+      "valor_real": 25297267.651321
     },
     {
       "categoria": "Divulgação da atividade parlamentar",
-      "valor_real": 22809483.62377798
+      "valor_real": 22896383.62377798
     },
     {
       "categoria": "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.",
-      "valor_real": 20549055.575391024
+      "valor_real": 20689042.968467683
     },
     {
       "categoria": "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos. ",
-      "valor_real": 4911017.874450716
+      "valor_real": 4943373.544450716
     },
     {
       "categoria": "Serviços de Segurança Privada",
@@ -46,24 +46,24 @@
   "rede": {
     "todos": {
       "pares": 3113,
-      "ligados": 494,
-      "conc_com": 0.6365421414375305,
-      "conc_sem": 0.6170451641082764,
-      "spearman": 0.028733616215535312
+      "ligados": 496,
+      "conc_com": 0.6358013153076172,
+      "conc_sem": 0.6171706318855286,
+      "spearman": 0.027375620293910587
     },
     "mesmo partido": {
       "pares": 326,
       "ligados": 63,
       "conc_com": 0.828444242477417,
       "conc_sem": 0.8135582804679871,
-      "spearman": 0.05331874219724406
+      "spearman": 0.05205704491179331
     },
     "partidos diferentes": {
       "pares": 2787,
-      "ligados": 431,
-      "conc_com": 0.6084914803504944,
-      "conc_sem": 0.5951084494590759,
-      "spearman": 0.018261082371430204
+      "ligados": 433,
+      "conc_com": 0.6077724099159241,
+      "conc_sem": 0.5952293276786804,
+      "spearman": 0.016777197402963084
     }
   },
   "patrimonio": {},

@@ -3,12 +3,12 @@
   "dataset": "votacoesOrientacoes",
   "ano": 2024,
   "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesOrientacoes/csv/votacoesOrientacoes-2024.csv",
-  "coletado_em": "2026-11-30T22:34:08+00:00",
-  "sha256": "eebc1daa1436438a0cafff44802da1864fa7c4979a5e68205533485278d2ab9f",
+  "coletado_em": "2026-12-07T22:51:46+00:00",
+  "sha256": "adccf994b15a75562641753f33e2ecc66cfdef326b2147c8511668728739f582",
   "linhas": 4361,
   "bytes_csv": 1023616,
-  "bytes_parquet": 28155,
-  "segundos": 1.5,
+  "bytes_parquet": 28156,
+  "segundos": 1.9,
   "versao_esquema": 1,
   "transformacao": "csv -> parquet, todas as colunas como texto, sem filtros"
 }

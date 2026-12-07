@@ -11,10 +11,10 @@
   },
   "comunidades_multi": 6,
   "comunidades_voto": 7,
-  "ari_multi_voto": 0.8909353639905943,
-  "ari_multi_partido": 0.36673009311599986,
-  "ari_voto_partido": 0.39725841173165494,
-  "pares_coautoria": 14155,
+  "ari_multi_voto": 0.8974739156012292,
+  "ari_multi_partido": 0.36360507256013747,
+  "ari_voto_partido": 0.38473586362976514,
+  "pares_coautoria": 14161,
   "pares_frentes": 166176,
   "frentes_analisadas": 320,
   "frentes_tematicas_efeito_claro": [
@@ -22,5 +22,5 @@
     "Agricultura Familiar",
     "Segurança Pública"
   ],
-  "frentes_bloco": 43
+  "frentes_bloco": 44
 }

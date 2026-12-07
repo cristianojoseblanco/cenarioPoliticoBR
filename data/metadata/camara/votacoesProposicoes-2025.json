@@ -3,12 +3,12 @@
   "dataset": "votacoesProposicoes",
   "ano": 2025,
   "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesProposicoes/csv/votacoesProposicoes-2025.csv",
-  "coletado_em": "2026-11-16T19:36:41+00:00",
-  "sha256": "0c7a09dcd848ba8bff4631054019bd2e2a70a8cdb4ab77f022664beea38ef9d6",
+  "coletado_em": "2026-12-07T22:52:05+00:00",
+  "sha256": "ad0240607ec9746ce669e3e28dd7fb4f8bd5079a76f59b58db9919b0a78a7fc6",
   "linhas": 10333,
   "bytes_csv": 5001145,
-  "bytes_parquet": 628555,
-  "segundos": 1.8,
+  "bytes_parquet": 628529,
+  "segundos": 2.1,
   "versao_esquema": 1,
   "transformacao": "csv -> parquet, todas as colunas como texto, sem filtros"
 }

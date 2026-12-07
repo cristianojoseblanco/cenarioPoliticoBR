@@ -3,11 +3,11 @@
   "polo_b": "C3",
   "polo_governo": "C3",
   "margem_apertada": 0.1,
-  "votacoes": 1138,
-  "polarizadas": 789,
+  "votacoes": 1147,
+  "polarizadas": 794,
   "apertadas": 30,
-  "vitorias_gov": 760,
+  "vitorias_gov": 767,
   "votos_para_virar_mediana": 103.0,
-  "fracao_fora_para_virar_mediana": 0.5141522029372496,
-  "fora_no_lado_gov_medio": 0.6083075319079971
+  "fracao_fora_para_virar_mediana": 0.5152838427947598,
+  "fora_no_lado_gov_medio": 0.6055051372833754
 }

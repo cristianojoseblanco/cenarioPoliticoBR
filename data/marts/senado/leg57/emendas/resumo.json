@@ -7,53 +7,53 @@
     2026,
     2027
   ],
-  "emendas": 2834,
+  "emendas": 2843,
   "autores_ligados": 82,
   "autores_total": 647,
-  "empenhado": 16462139746.630001,
-  "pago": 14732973931.55,
-  "execucao_mediana": 0.9295339058651416,
-  "conexao_mediana": 0.41303620499978977,
-  "frac_base_mediana": 0.26737575884586173,
+  "empenhado": 16489732296.310001,
+  "pago": 14820697702.34,
+  "execucao_mediana": 0.9341637417999158,
+  "conexao_mediana": 0.4130304495543892,
+  "frac_base_mediana": 0.2868574710694438,
   "tempo": {
-    "spearman": 0.06949797319534694,
-    "p": 0.02023853240988237,
+    "spearman": 0.06933699582359344,
+    "p": 0.020530717565854614,
     "n": 1116,
     "apoio_meses_com_pagamento": -0.004250635494893372
   },
   "necessidade": [
     {
       "indicador": "pib_per_capita",
-      "spearman": -0.06909073384036274,
-      "p": 2.450830029975345e-07,
+      "spearman": -0.06824893844505382,
+      "p": 3.425613036257389e-07,
       "n": 5570
     },
     {
       "indicador": "alfabetizacao",
-      "spearman": -0.2340874349359305,
-      "p": 3.313642889896995e-70,
+      "spearman": -0.23314836185382035,
+      "p": 1.2110711868189368e-69,
       "n": 5570
     },
     {
       "indicador": "pop_2022",
-      "spearman": -0.2870526528210652,
-      "p": 3.9659309922210853e-106,
+      "spearman": -0.2879287468125538,
+      "p": 8.572263919031649e-107,
       "n": 5570
     },
     {
       "indicador": "urbanizacao",
-      "spearman": -0.2843985776539879,
-      "p": 3.9733496580355585e-104,
+      "spearman": -0.2854944747845719,
+      "p": 5.965439571703273e-105,
       "n": 5570
     },
     {
       "indicador": "densidade",
-      "spearman": -0.26314600158561235,
-      "p": 6.989751306536599e-89,
+      "spearman": -0.2643314101059545,
+      "p": 1.0715078333574287e-89,
       "n": 5570
     }
   ],
-  "execucao_apoio_dentro": 0.3449890820334792,
-  "execucao_apoio_dentro_p": 0.0021214917034267783,
-  "necessidade_pib": -0.06909073384036274
+  "execucao_apoio_dentro": 0.31428421178232985,
+  "execucao_apoio_dentro_p": 0.005375378782404342,
+  "necessidade_pib": -0.06824893844505382
 }

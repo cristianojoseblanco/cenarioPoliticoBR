@@ -4,10 +4,10 @@ Parâmetros em `config/sources.yaml` → `governabilidade`.
 
 ## Orientação e resultado
 
-- Votações nominais: 189; com orientação do Governo Sim/Não/Obstrução: 127 de 189 (67,2%)
+- Votações nominais: 191; com orientação do Governo Sim/Não/Obstrução: 127 de 191 (66,5%)
 - Governo venceu: 111 de 127 (87,4%)
   - em votações de quórum qualificado (PEC, PLP): 91 de 97 (93,8%)
-- Resultado pelo campo `aprovacao`: 189 de 189 (100,0%); pelo placar nas demais.
+- Resultado pelo campo `aprovacao`: 191 de 191 (100,0%); pelo placar nas demais.
 
 ## Por comunidade
 
@@ -22,22 +22,22 @@ Parâmetros em `config/sources.yaml` → `governabilidade`.
 
 | Partido | Senadores no período | Apoio ao governo | Disciplina | Votos com disciplina medida | Coesão (Rice) |
 | --- | --- | --- | --- | --- | --- |
-| PT | 11 | 99,2% | 98,9% | 1.134 de 1.462 (77,6%) | 94,2% |
-| MDB | 13 | 95,4% | 95,7% | 1.039 de 1.536 (67,6%) | 86,8% |
-| PSB | 10 | 90,3% | 99,1% | 346 de 661 (52,3%) | 86,1% |
-| PSD | 21 | 89,8% | 94,0% | 1.426 de 2.087 (68,3%) | 81,3% |
-| UNIÃO | 11 | 75,4% | 91,6% | 690 de 974 (70,8%) | 78,2% |
-| PODE | 8 | 69,5% | 94,7% | 415 de 760 (54,6%) | 78,5% |
-| PSDB | 7 | 68,1% | 91,8% | 182 de 390 (46,7%) | 81,5% |
-| PP | 11 | 65,2% | 96,9% | 548 de 1.063 (51,6%) | 82,7% |
-| REPUBLICANOS | 7 | 57,6% | 97,9% | 386 de 765 (50,5%) | 84,1% |
-| PL | 23 | 54,0% | 96,7% | 1.530 de 2.082 (73,5%) | 89,9% |
+| PT | 11 | 99,2% | 98,9% | 1.134 de 1.477 (76,8%) | 94,1% |
+| MDB | 13 | 95,4% | 95,7% | 1.039 de 1.552 (66,9%) | 86,9% |
+| PSB | 10 | 90,3% | 99,1% | 346 de 671 (51,6%) | 86,3% |
+| PSD | 21 | 89,8% | 94,0% | 1.426 de 2.109 (67,6%) | 81,5% |
+| UNIÃO | 11 | 75,4% | 91,6% | 690 de 976 (70,7%) | 78,2% |
+| PODE | 8 | 69,5% | 94,7% | 415 de 761 (54,5%) | 78,5% |
+| PSDB | 7 | 68,1% | 91,8% | 182 de 398 (45,7%) | 82,0% |
+| PP | 11 | 65,2% | 96,9% | 548 de 1.078 (50,8%) | 82,9% |
+| REPUBLICANOS | 7 | 57,6% | 97,9% | 386 de 775 (49,8%) | 84,2% |
+| PL | 23 | 54,0% | 96,7% | 1.530 de 2.101 (72,8%) | 90,0% |
 
 \* Disciplina medida em menos de 30% dos votos do partido: ler com cautela.
 
 ## Cobertura da disciplina
 
-- Votos com valor com orientação de referência (partido, federação ou bloco): 8.009 de 12.464 (64,3%)
+- Votos com valor com orientação de referência (partido, federação ou bloco): 8.009 de 12.587 (63,6%)
   - referência usada (votos com valor): partido: 8.009; federacao: 0; bloco: 0
 - Votos sem medida: o partido liberou a bancada, ninguém orientou por ele, ou ele estava na parte cortada do nome de um bloco ("...").
 
